@@ -1,0 +1,24 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Evidence sets and documents
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: The validator's own tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Every set and document (POLICY.md, docs/manifest.md)
+        run: python3 tools/validate.py
