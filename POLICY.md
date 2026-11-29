@@ -29,10 +29,24 @@ When in doubt, it is not published.
    - the hashes and sizes;
    - the limits;
    - content that must never be published: e-mail addresses, known secret formats, private key blocks, home folders, links to hosts other than GitHub's.
-4. **Human review.** A person reviews the set before it is merged. The validator does not replace that review: it catches only what it knows.
+4. **Human review.** A person reviews the set before it is merged, with the pull request's checklist. The validator does not replace that review: it catches only what it knows.
+   - `main` takes changes only through pull requests that pass the `validate` check; force-pushes and deleting `main` are refused.
 5. **Append-only.** Once merged, a set is never edited.
    - A mistake is corrected by a new set whose manifest names the old one in `supersedes`.
    - Content that must not be public is removed, and the removal is recorded in the project's `README.md`, with the date and the reason. A plain removal leaves the content in the repository's history, so the history is rewritten as well.
+
+## Provenance
+
+- A set records the execution it actually comes from: the repository, workflow, run, attempt and jobs of a CI run, or how a local run was made. It is never presented as another execution.
+- The subject commit is the commit that execution tested. Evidence from a pull request's run names that run and that commit, never a later commit of `main`.
+- For a project's first set, and for sets that stand for a release, the preferred execution is the first run of `main` after the change was merged.
+- Screens and diagnostics (screenshots, terminal captures, process listings) are included where the execution produced them. A set does not make new ones after the fact and present them as part of that execution.
+
+## Third-party material
+
+- Original material here is published under CC BY 4.0 (documentation and evidence) or MIT (tools, schemas and tests): see [LICENSE](LICENSE).
+- Third-party material keeps its own license. A set that includes any (output or screens of a third-party program beyond ordinary log lines, a third-party file) names it and its license in the file's `description` in the manifest, or in `notes`.
+- Material whose license does not allow publishing it here is not published; the manifest refers to where it can be found instead.
 
 ## Limits
 
