@@ -1,0 +1,14 @@
+qa-evidence is published under two licenses.
+
+Documentation and evidence: Creative Commons Attribution 4.0 International
+(CC BY 4.0), in LICENSES/CC-BY-4.0.txt. This covers the original material in
+README.md, POLICY.md, docs/ and projects/ (the projects' indexes and the
+evidence sets: manifests, logs, reports, screenshots and recordings).
+
+Validation tools, schemas and tests: MIT, in LICENSES/MIT.txt. This covers
+tools/, schema/, tests/ and .github/.
+
+Third-party material keeps its own license. Where an evidence set includes
+any (output or screens of a third-party program, for example), its manifest
+names that material and its license, and the material is not relicensed by
+being published here. See POLICY.md, "Third-party material".

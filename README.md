@@ -45,3 +45,11 @@ The same checks run on every pull request and push (`.github/workflows/validate.
 | Project | Repository | Evidence |
 |---|---|---|
 | divide | [divengine/divide](https://github.com/divengine/divide) | [projects/divide](projects/divide/README.md) |
+
+## License
+
+- Documentation and evidence: [CC BY 4.0](LICENSES/CC-BY-4.0.txt).
+- Validation tools, schemas and tests: [MIT](LICENSES/MIT.txt).
+- Third-party material keeps its own license.
+
+See [LICENSE](LICENSE) for which files each covers, and [POLICY.md](POLICY.md) for third-party material.
