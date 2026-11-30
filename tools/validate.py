@@ -42,8 +42,13 @@ FORBIDDEN = [
      "a personal home folder"),
     (re.compile("\u2014"), "an em dash"),
 ]
-URL = re.compile(r"https?://([A-Za-z0-9.-]+)")
+URL = re.compile(r"https?://([A-Za-z0-9.-]+)[^\s\"'<>)]*")
 ALLOWED_HOSTS = re.compile(r"^(github\.com|([a-z0-9-]+\.)*githubusercontent\.com|json-schema\.org)$")
+LOOPBACK = re.compile(r"^(127\.0\.0\.1|localhost)$")  # the CI runner's own local servers: no host of anyone's
+# What a terminal screenshot as SVG (Textual's export) carries by itself, and nothing else: the SVG
+# namespace, the public FiraCode web font it names, and Textual's credit link.
+SVG_REFERENCES = re.compile(r"^(http://www\.w3\.org/|https://cdnjs\.cloudflare\.com/ajax/libs/firacode/[0-9.]+/"
+                            r"|https://www\.textualize\.io/?$)")
 
 
 # ------------------------------------------------------------------ JSON Schema (the subset used)
@@ -105,11 +110,15 @@ def sha256(path: Path) -> str:
     return h.hexdigest()
 
 
-def content_problems(name: str, text: str) -> list[str]:
+def content_problems(name: str, text: str, media_type: str = "text/plain") -> list[str]:
     problems = [f"{name}: {what}" for pattern, what in FORBIDDEN if pattern.search(text)]
-    for host in URL.findall(text):
-        if not ALLOWED_HOSTS.match(host.lower()):
-            problems.append(f"{name}: a link to {host} (only GitHub's hosts)")
+    for match in URL.finditer(text):
+        host, url = match.group(1).lower(), match.group(0)
+        if ALLOWED_HOSTS.match(host) or LOOPBACK.match(host):
+            continue
+        if media_type == "image/svg+xml" and SVG_REFERENCES.match(url):
+            continue
+        problems.append(f"{name}: a link to {host} (only GitHub's hosts)")
     return problems
 
 
@@ -167,7 +176,7 @@ def check_set(folder: Path, schema: dict) -> list[str]:
             problems.append(f"{path}: its SHA-256 is not the manifest's")
         if entry["media_type"].startswith(TEXT_TYPES):
             try:
-                problems += content_problems(path, file.read_text(encoding="utf-8"))
+                problems += content_problems(path, file.read_text(encoding="utf-8"), entry["media_type"])
             except UnicodeDecodeError:
                 problems.append(f"{path}: a text file that is not UTF-8")
     if total > SET_LIMIT:

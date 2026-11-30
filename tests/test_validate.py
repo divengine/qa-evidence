@@ -110,6 +110,29 @@ class Sets(unittest.TestCase):
         self.write(text="/home/runner/work/divide/x.py\nhttps://github.com/divengine/divide\n")
         self.assertEqual(self.problems(), [])
 
+    def svg(self, body: str, media_type: str = "image/svg+xml") -> None:
+        data = body.encode("utf-8")
+        (self.folder / "screens").mkdir(exist_ok=True)
+        (self.folder / "screens" / "01-opened.svg").write_bytes(data)
+        self.write()
+        m = json.loads((self.folder / "manifest.json").read_text(encoding="utf-8"))
+        m["files"].append({"path": "screens/01-opened.svg", "sha256": hashlib.sha256(data).hexdigest(),
+                           "bytes": len(data), "media_type": media_type})
+        (self.folder / "manifest.json").write_text(json.dumps(m, indent=2), encoding="utf-8")
+
+    def test_a_terminal_screenshot_keeps_only_its_own_standard_references(self):
+        textual = ('<svg xmlns="http://www.w3.org/2000/svg"><style>@font-face {src: '
+                   'url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Regular.woff2")}</style>'
+                   '<a href="https://www.textualize.io">Textual</a><text>http://127.0.0.1:50495/</text></svg>')
+        self.svg(textual)
+        self.assertEqual(self.problems(), [])
+        self.svg(textual, media_type="text/plain")                     # the same links outside an SVG: refused
+        self.assertFails("a link to cdnjs.cloudflare.com")
+        self.svg(textual.replace("firacode/6.2.0", "other/1.0"))     # another file of that host: refused
+        self.assertFails("a link to cdnjs.cloudflare.com")
+        self.svg(textual.replace("https://www.textualize.io", "https://tracker.example.com/x"))
+        self.assertFails("a link to tracker.example.com")
+
     def test_a_symbolic_link_is_refused(self):
         self.write()
         (self.folder / "logs" / "link.txt").symlink_to("/etc/hostname")
