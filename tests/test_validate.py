@@ -132,6 +132,14 @@ class Sets(unittest.TestCase):
         self.assertFails("a link to cdnjs.cloudflare.com")
         self.svg(textual.replace("https://www.textualize.io", "https://tracker.example.com/x"))
         self.assertFails("a link to tracker.example.com")
+        for other in ("firacode/6.2.0/woff2/Other.woff2", "firacode/9.9.9/woff2/FiraCode-Regular.woff2",
+                      "firacode/6.2.0/woff2/FiraCode-Regular.woff2?x=1"):
+            self.svg(textual.replace("firacode/6.2.0/woff2/FiraCode-Regular.woff2", other))
+            self.assertFails("a link to cdnjs.cloudflare.com")   # only the exact files Textual names
+        self.svg(textual.replace("http://www.w3.org/2000/svg", "http://www.w3.org/other"))
+        self.assertFails("a link to www.w3.org")
+        self.svg(textual.replace("https://www.textualize.io", "https://www.textualize.io/blog"))
+        self.assertFails("a link to www.textualize.io")
 
     def test_a_symbolic_link_is_refused(self):
         self.write()

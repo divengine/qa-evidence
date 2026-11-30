@@ -45,10 +45,18 @@ FORBIDDEN = [
 URL = re.compile(r"https?://([A-Za-z0-9.-]+)[^\s\"'<>)]*")
 ALLOWED_HOSTS = re.compile(r"^(github\.com|([a-z0-9-]+\.)*githubusercontent\.com|json-schema\.org)$")
 LOOPBACK = re.compile(r"^(127\.0\.0\.1|localhost)$")  # the CI runner's own local servers: no host of anyone's
-# What a terminal screenshot as SVG (Textual's export) carries by itself, and nothing else: the SVG
-# namespace, the public FiraCode web font it names, and Textual's credit link.
-SVG_REFERENCES = re.compile(r"^(http://www\.w3\.org/|https://cdnjs\.cloudflare\.com/ajax/libs/firacode/[0-9.]+/"
-                            r"|https://www\.textualize\.io/?$)")
+# What a terminal screenshot as SVG (Textual's export) carries by itself, and nothing else, each exactly:
+# the SVG namespace, the four files of the public FiraCode 6.2.0 web font it names, and Textual's credit
+# link. Another version, another file or another path of those hosts is refused like any other link.
+FIRACODE = "https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/"
+SVG_REFERENCES = frozenset({
+    "http://www.w3.org/2000/svg",
+    FIRACODE + "woff2/FiraCode-Regular.woff2",
+    FIRACODE + "woff/FiraCode-Regular.woff",
+    FIRACODE + "woff2/FiraCode-Bold.woff2",
+    FIRACODE + "woff/FiraCode-Bold.woff",
+    "https://www.textualize.io",
+})
 
 
 # ------------------------------------------------------------------ JSON Schema (the subset used)
@@ -116,7 +124,7 @@ def content_problems(name: str, text: str, media_type: str = "text/plain") -> li
         host, url = match.group(1).lower(), match.group(0)
         if ALLOWED_HOSTS.match(host) or LOOPBACK.match(host):
             continue
-        if media_type == "image/svg+xml" and SVG_REFERENCES.match(url):
+        if media_type == "image/svg+xml" and url in SVG_REFERENCES:
             continue
         problems.append(f"{name}: a link to {host} (only GitHub's hosts)")
     return problems
