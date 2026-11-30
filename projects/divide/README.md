@@ -15,10 +15,9 @@ The acceptance tests run on Linux, in the `acceptance` and `terminal` jobs of di
 
 ## Sets
 
-| Set | Commit | Result |
-|---|---|---|
-
-No set has been published yet.
+| Set | Commit | Execution | Result |
+|---|---|---|---|
+| [2026-11-29-a602990-acceptance-linux](sets/2026-11-29-a602990-acceptance-linux/manifest.json) | [a602990](https://github.com/divengine/divide/commit/a6029903e165bcc8a97700375806447e844c3d92) | [tests run 46325404890](https://github.com/divengine/divide/actions/runs/46325404890), push to main | passed: AT-001, AT-010, RT-001, RT-002 |
 
 ## Removals
 

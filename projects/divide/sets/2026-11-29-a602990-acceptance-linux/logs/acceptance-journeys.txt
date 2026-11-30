@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.12.16/x64/bin/python
+rootdir: /home/runner/work/divide/divide
+configfile: pyproject.toml
+plugins: platformdirs-4.14.9, anyio-4.16.0, asyncio-1.5.0
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 9 items
+
+acceptance/journeys/test_at_001_edit_save_reopen.py::test_edit_save_and_reopen PASSED [ 11%]
+acceptance/journeys/test_at_010_run_the_generator.py::test_the_generator_runs_from_divide_and_its_artifacts_check PASSED [ 22%]
+acceptance/journeys/test_support_checks.py::test_the_process_check_finds_a_survivor_and_only_this_tests PASSED [ 33%]
+acceptance/journeys/test_support_checks.py::test_the_artifact_check_reports_a_broken_class[public readonly ?string $homepage-public readonly string $homepage-are not the model's fields] PASSED [ 44%]
+acceptance/journeys/test_support_checks.py::test_the_artifact_check_reports_a_broken_class[public readonly int $downloads-public int $downloads-promoted readonly] PASSED [ 55%]
+acceptance/journeys/test_support_checks.py::test_the_artifact_check_reports_a_broken_class[function toArray-function asArray-no public toArray()] PASSED [ 66%]
+acceptance/journeys/test_support_checks.py::test_the_artifact_check_reports_a_broken_class[final class-final clas-php -l] PASSED [ 77%]
+acceptance/journeys/test_support_checks.py::test_the_artifact_check_reports_a_readme_or_manifest_that_disagrees PASSED [ 88%]
+acceptance/journeys/test_support_checks.py::test_a_process_left_by_a_passing_scenario_fails_it_and_its_evidence_is_kept PASSED [100%]
+
+============================== 9 passed in 18.69s ==============================

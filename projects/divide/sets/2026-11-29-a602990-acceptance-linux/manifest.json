@@ -1,0 +1,101 @@
+{
+  "manifest_version": 1,
+  "set": "2026-11-29-a602990-acceptance-linux",
+  "project": "divide",
+  "suite": "acceptance-linux",
+  "subject": {
+    "repository": "divengine/divide",
+    "commit": "a6029903e165bcc8a97700375806447e844c3d92",
+    "ref": "main"
+  },
+  "catalogue": {
+    "repository": "divengine/divide",
+    "path": "docs/acceptance-catalogue.md",
+    "commit": "a6029903e165bcc8a97700375806447e844c3d92"
+  },
+  "execution": {
+    "kind": "github-actions",
+    "repository": "divengine/divide",
+    "workflow": "tests",
+    "run_id": 46325404890,
+    "run_attempt": 1,
+    "url": "https://github.com/divengine/divide/actions/runs/46325404890",
+    "jobs": [
+      {
+        "name": "Acceptance journeys (Linux)",
+        "result": "success",
+        "url": "https://github.com/divengine/divide/actions/runs/46325404890/job/141542955166"
+      },
+      {
+        "name": "Real terminal (Linux)",
+        "result": "success",
+        "url": "https://github.com/divengine/divide/actions/runs/46325404890/job/141542955032"
+      }
+    ]
+  },
+  "environment": {
+    "os": "ubuntu-latest",
+    "python": "3.12.16",
+    "php": "8.3.37",
+    "tools": {
+      "pytest": "9.2.0",
+      "tui-test": "0.1.1",
+      "psutil": "7.2.2"
+    }
+  },
+  "started_at": "2026-11-29T23:49:58Z",
+  "finished_at": "2026-11-29T23:50:42Z",
+  "result": "passed",
+  "cases": [
+    {
+      "id": "AT-001",
+      "title": "Edit a file, save it, and find it saved when the project is opened again",
+      "result": "passed",
+      "files": [
+        "logs/acceptance-journeys.txt"
+      ]
+    },
+    {
+      "id": "AT-010",
+      "title": "Run examples/generator from divide and get artifacts that say what the model says",
+      "result": "passed",
+      "files": [
+        "logs/acceptance-journeys.txt"
+      ]
+    },
+    {
+      "id": "RT-001",
+      "title": "divide starts in a real terminal, takes keys, saves and exits cleanly",
+      "result": "passed",
+      "files": [
+        "logs/real-terminal.txt"
+      ]
+    },
+    {
+      "id": "RT-002",
+      "title": "Exiting divide stops what it started: no hang, no process left",
+      "result": "passed",
+      "files": [
+        "logs/real-terminal.txt"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "logs/acceptance-journeys.txt",
+      "sha256": "cfc8c7777928759866200fa4c388a300157086d1f6cbdde491b38b6ba742edd0",
+      "bytes": 1834,
+      "media_type": "text/plain",
+      "description": "The pytest -v session of the job, cut from the run's public log"
+    },
+    {
+      "path": "logs/real-terminal.txt",
+      "sha256": "416364cdfedd96704c781c2b43be03f810af5f27e1d64e48f601003e100db5e9",
+      "bytes": 779,
+      "media_type": "text/plain",
+      "description": "The pytest -v session of the job, cut from the run's public log"
+    }
+  ],
+  "supersedes": null,
+  "notes": "The acceptance tests of divide, run in CI on Linux in strict mode by the first run of main after they were merged (push event) (a scenario that cannot run fails). The journeys log also holds the checks of the tests' own support code (test_support_checks.py), which are not catalogue cases. Durations per case are not recorded: see the logs. Screens and process listings are written by these jobs only when a scenario fails, so this passing run has none; the jobs' full logs are in the run."
+}
