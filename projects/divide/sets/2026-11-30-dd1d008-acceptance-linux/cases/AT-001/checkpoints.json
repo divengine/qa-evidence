@@ -1,0 +1,26 @@
+{
+ "test": "acceptance/journeys/test_at_001_edit_save_reopen.py::test_edit_save_and_reopen",
+ "checkpoints": [
+  {
+   "order": 1,
+   "name": "opened",
+   "caption": "divide opened the project with page.tpl",
+   "screen": "01-opened.svg",
+   "text": "01-opened.txt"
+  },
+  {
+   "order": 2,
+   "name": "saved",
+   "caption": "F2 saved World Hello to page.tpl",
+   "screen": "02-saved.svg",
+   "text": "02-saved.txt"
+  },
+  {
+   "order": 3,
+   "name": "reopened",
+   "caption": "Opened again, page.tpl shows World Hello, with no unsaved mark",
+   "screen": "03-reopened.svg",
+   "text": "03-reopened.txt"
+  }
+ ]
+}

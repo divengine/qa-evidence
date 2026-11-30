@@ -1,0 +1,293 @@
+{
+  "manifest_version": 1,
+  "set": "2026-11-30-dd1d008-acceptance-linux",
+  "project": "divide",
+  "suite": "acceptance-linux",
+  "subject": {
+    "repository": "divengine/divide",
+    "commit": "dd1d00891f1e98bab93c8aa1c8ac1f696000568c",
+    "ref": "main"
+  },
+  "catalogue": {
+    "repository": "divengine/divide",
+    "path": "docs/acceptance-catalogue.md",
+    "commit": "dd1d00891f1e98bab93c8aa1c8ac1f696000568c"
+  },
+  "execution": {
+    "kind": "github-actions",
+    "repository": "divengine/divide",
+    "workflow": "tests",
+    "run_id": 46336434146,
+    "run_attempt": 1,
+    "url": "https://github.com/divengine/divide/actions/runs/46336434146",
+    "jobs": [
+      {
+        "name": "Acceptance journeys (Linux)",
+        "result": "success",
+        "url": "https://github.com/divengine/divide/actions/runs/46336434146/job/141577758267"
+      },
+      {
+        "name": "Real terminal (Linux)",
+        "result": "success",
+        "url": "https://github.com/divengine/divide/actions/runs/46336434146/job/141577758224"
+      }
+    ]
+  },
+  "environment": {
+    "os": "ubuntu-latest",
+    "python": "3.12.16",
+    "php": "8.3.37",
+    "tools": {
+      "pytest": "9.2.0",
+      "tui-test": "0.1.1",
+      "psutil": "7.2.2"
+    }
+  },
+  "started_at": "2026-11-30T01:42:15Z",
+  "finished_at": "2026-11-30T01:42:54Z",
+  "result": "passed",
+  "cases": [
+    {
+      "id": "AT-001",
+      "title": "Edit a file, save it, and find it saved when the project is opened again",
+      "result": "passed",
+      "files": [
+        "logs/acceptance-journeys.txt",
+        "cases/AT-001/01-opened.svg",
+        "cases/AT-001/01-opened.txt",
+        "cases/AT-001/02-saved.svg",
+        "cases/AT-001/02-saved.txt",
+        "cases/AT-001/03-reopened.svg",
+        "cases/AT-001/03-reopened.txt",
+        "cases/AT-001/checkpoints.json"
+      ]
+    },
+    {
+      "id": "AT-010",
+      "title": "Run examples/generator from divide and get artifacts that say what the model says",
+      "result": "passed",
+      "files": [
+        "logs/acceptance-journeys.txt",
+        "cases/AT-010/01-flow-opened.svg",
+        "cases/AT-010/01-flow-opened.txt",
+        "cases/AT-010/02-first-run-done.svg",
+        "cases/AT-010/02-first-run-done.txt",
+        "cases/AT-010/03-second-run-done.svg",
+        "cases/AT-010/03-second-run-done.txt",
+        "cases/AT-010/checkpoints.json"
+      ]
+    },
+    {
+      "id": "RT-001",
+      "title": "divide starts in a real terminal, takes keys, saves and exits cleanly",
+      "result": "passed",
+      "files": [
+        "logs/real-terminal.txt",
+        "cases/RT-001/01-started.svg",
+        "cases/RT-001/01-started.txt",
+        "cases/RT-001/02-saved.svg",
+        "cases/RT-001/02-saved.txt",
+        "cases/RT-001/checkpoints.json"
+      ]
+    },
+    {
+      "id": "RT-002",
+      "title": "Exiting divide stops what it started: no hang, no process left",
+      "result": "passed",
+      "files": [
+        "logs/real-terminal.txt",
+        "cases/RT-002/01-web-server-dialog.svg",
+        "cases/RT-002/01-web-server-dialog.txt",
+        "cases/RT-002/02-serving.svg",
+        "cases/RT-002/02-serving.txt",
+        "cases/RT-002/checkpoints.json"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "logs/acceptance-journeys.txt",
+      "sha256": "84bb8936d66090ee25fd5ea5dfa76b606dd02cd846e48d065ebe9e520c6f87c6",
+      "bytes": 1971,
+      "media_type": "text/plain",
+      "description": "The pytest -v session of the Acceptance journeys job, cut from the run's public log"
+    },
+    {
+      "path": "logs/real-terminal.txt",
+      "sha256": "79189c8a0a68833c02d26f8c2b11f052d0b991aca8c7398990cfe059d6547c31",
+      "bytes": 779,
+      "media_type": "text/plain",
+      "description": "The pytest -v session of the Real terminal job, cut from the run's public log"
+    },
+    {
+      "path": "cases/AT-001/01-opened.svg",
+      "sha256": "aa779daaea939ed3bf7a0e5b159e96a347fd0dcbfed655518302e31cee877c0d",
+      "bytes": 39072,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 1, opened: divide opened the project with page.tpl (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/AT-001/01-opened.txt",
+      "sha256": "1f1e9c4ac15d93569a02beee831b1da2311c26e03efb5fbc3bd06e1b585c7446",
+      "bytes": 3492,
+      "media_type": "text/plain",
+      "description": "Checkpoint 1, opened: divide opened the project with page.tpl (screen as text)"
+    },
+    {
+      "path": "cases/AT-001/02-saved.svg",
+      "sha256": "bb9ff12ec21d7d3ead3e9380e3f1a453dc0180e75000db93daa23a7225cec23a",
+      "bytes": 38996,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 2, saved: F2 saved World Hello to page.tpl (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/AT-001/02-saved.txt",
+      "sha256": "ca576f42d623e84dae742e8e02a1d39f36ba1b3671de7420fa039f83c4466b4d",
+      "bytes": 3492,
+      "media_type": "text/plain",
+      "description": "Checkpoint 2, saved: F2 saved World Hello to page.tpl (screen as text)"
+    },
+    {
+      "path": "cases/AT-001/03-reopened.svg",
+      "sha256": "450ec8401b6c30db79250bba24ceb5928e88823e8f820173d027dfbb2711299c",
+      "bytes": 38828,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 3, reopened: Opened again, page.tpl shows World Hello, with no unsaved mark (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/AT-001/03-reopened.txt",
+      "sha256": "637536d12d739e7825b5c8ebf1d3837127dd28d83bfc6c7ca561d093b896e24e",
+      "bytes": 3492,
+      "media_type": "text/plain",
+      "description": "Checkpoint 3, reopened: Opened again, page.tpl shows World Hello, with no unsaved mark (screen as text)"
+    },
+    {
+      "path": "cases/AT-001/checkpoints.json",
+      "sha256": "e6f7b02664a056aaef6cd2c27ab3fda4ff4cc89fe1425e771a3938d4ff2fcbf3",
+      "bytes": 611,
+      "media_type": "application/json",
+      "description": "The checkpoints' order and captions, as the test wrote them"
+    },
+    {
+      "path": "cases/AT-010/01-flow-opened.svg",
+      "sha256": "67f7a18fe8ae022e66246346dbbdd8342d82a9acfaf4545e6cbe980369803e44",
+      "bytes": 89460,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 1, flow-opened: The generator's Flow, open in divide (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/AT-010/01-flow-opened.txt",
+      "sha256": "97223afc6dd5396db6ef973f35322cd55c697be5abbf2dffab4bfeb991f91cf7",
+      "bytes": 6266,
+      "media_type": "text/plain",
+      "description": "Checkpoint 1, flow-opened: The generator's Flow, open in divide (screen as text)"
+    },
+    {
+      "path": "cases/AT-010/02-first-run-done.svg",
+      "sha256": "29494776df86cfa7a585fb1bbd5bbf2dd83d53a21592f3434e89f46e087ed6a6",
+      "bytes": 144215,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 2, first-run-done: The first run ended done (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/AT-010/02-first-run-done.txt",
+      "sha256": "677c4bad6a7a288e3c9a06a76dfad9c507058c392a95497935c17627edfa5376",
+      "bytes": 6358,
+      "media_type": "text/plain",
+      "description": "Checkpoint 2, first-run-done: The first run ended done (screen as text)"
+    },
+    {
+      "path": "cases/AT-010/03-second-run-done.svg",
+      "sha256": "7374c73b42f8d960335ededd640df934435846a79e3004a287f44aba5d110041",
+      "bytes": 144138,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 3, second-run-done: The second run ended done and skipped generation (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/AT-010/03-second-run-done.txt",
+      "sha256": "2c5ec60f34a518c51d2a0022abb4d37790918793fda955a3c6494644849e5460",
+      "bytes": 6358,
+      "media_type": "text/plain",
+      "description": "Checkpoint 3, second-run-done: The second run ended done and skipped generation (screen as text)"
+    },
+    {
+      "path": "cases/AT-010/checkpoints.json",
+      "sha256": "5a63cc7ba9d91abf5002406eed82c72feeea8490dceaa3fe19d8b0fdf9c8b287",
+      "bytes": 684,
+      "media_type": "application/json",
+      "description": "The checkpoints' order and captions, as the test wrote them"
+    },
+    {
+      "path": "cases/RT-001/01-started.svg",
+      "sha256": "e090cbabb278666bf416ab15ecd1b0d8dc12762ec92ac650b97c4da30a02a93a",
+      "bytes": 14280,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 1, started: divide started in a real terminal with page.tpl (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/RT-001/01-started.txt",
+      "sha256": "600f563f6185430df20bd1c094415aa78a59ac0d481ea334d5935a43aec3888a",
+      "bytes": 2301,
+      "media_type": "text/plain",
+      "description": "Checkpoint 1, started: divide started in a real terminal with page.tpl (screen as text)"
+    },
+    {
+      "path": "cases/RT-001/02-saved.svg",
+      "sha256": "af0bc96423faa8a0bbb0326b00260de3395c29ec7ea6a7246ecc4614609fbb26",
+      "bytes": 15229,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 2, saved: F2 saved World Hello, and divide said so (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/RT-001/02-saved.txt",
+      "sha256": "a149f2f398eecb1c1ffe858f6f73cffad75c80bfd798c696f49798024d0eedc9",
+      "bytes": 2215,
+      "media_type": "text/plain",
+      "description": "Checkpoint 2, saved: F2 saved World Hello, and divide said so (screen as text)"
+    },
+    {
+      "path": "cases/RT-001/checkpoints.json",
+      "sha256": "1bc21372beba254d2de91dcc7c636079183be6ead20aa6688b48614d3e9dbe06",
+      "bytes": 446,
+      "media_type": "application/json",
+      "description": "The checkpoints' order and captions, as the test wrote them"
+    },
+    {
+      "path": "cases/RT-002/01-web-server-dialog.svg",
+      "sha256": "84cdfb620f579c3127bd2ef35a1544bfe4a56dc98c49505b2426342ce02e9dbd",
+      "bytes": 27018,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 1, web-server-dialog: Run > Web server, with a free address and no browser (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/RT-002/01-web-server-dialog.txt",
+      "sha256": "b02f0ce224ffe645e5fcf473e75c5ba2c708cc0034689afe03106e5926c1eae1",
+      "bytes": 3366,
+      "media_type": "text/plain",
+      "description": "Checkpoint 1, web-server-dialog: Run > Web server, with a free address and no browser (screen as text)"
+    },
+    {
+      "path": "cases/RT-002/02-serving.svg",
+      "sha256": "b8b15a96f03d8d42aac7865963b34958a52d55ee7f6ea4041153ae6bd2654c15",
+      "bytes": 22124,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 2, serving: divide's php -S answered a request from outside divide (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/RT-002/02-serving.txt",
+      "sha256": "ec184807645d3249fc599434cf28fa995e7f2f292bbb83fd16d7c020f52d9d61",
+      "bytes": 3622,
+      "media_type": "text/plain",
+      "description": "Checkpoint 2, serving: divide's php -S answered a request from outside divide (screen as text)"
+    },
+    {
+      "path": "cases/RT-002/checkpoints.json",
+      "sha256": "daeb9cfe13d64fc31227ded7433f26b2d607f672a36621bec6ce3a83f9c6d010",
+      "bytes": 524,
+      "media_type": "application/json",
+      "description": "The checkpoints' order and captions, as the test wrote them"
+    }
+  ],
+  "supersedes": null,
+  "notes": "The acceptance tests of divide, run in CI on Linux in strict mode by the first run of main with the acceptance checkpoints (push event). The screens are the run's acceptance-checkpoints and terminal-checkpoints artifacts, published as produced: each is a screen at a moment the scenario's own checks had just confirmed. The SVG screens name the FiraCode web font (SIL Open Font License 1.1) by URL; the font is not included. The journeys log also holds the checks of the tests' own support code (test_support_checks.py), which are not catalogue cases. Durations per case are not recorded: see the logs."
+}
