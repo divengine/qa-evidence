@@ -29,6 +29,7 @@ When in doubt, it is not published.
    - the hashes and sizes;
    - the limits;
    - content that must never be published: e-mail addresses, known secret formats, private key blocks, home folders, links to hosts other than GitHub's.
+     - Two exceptions, for what the screens themselves carry. Loopback addresses (`127.0.0.1`, `localhost`) are the CI runner's own local servers. A terminal screenshot as SVG (Textual's export) may keep its own standard references, and only those: the SVG namespace (`www.w3.org`), the public FiraCode web font it names (`cdnjs.cloudflare.com/ajax/libs/firacode/`) and Textual's credit link (`www.textualize.io`). A screenshot is published as the execution produced it, so these are not removed.
 4. **Human review.** A person reviews the set before it is merged, with the pull request's checklist. The validator does not replace that review: it catches only what it knows.
    - `main` takes changes only through pull requests that pass the `validate` check; force-pushes and deleting `main` are refused.
 5. **Append-only.** Once merged, a set is never edited.
