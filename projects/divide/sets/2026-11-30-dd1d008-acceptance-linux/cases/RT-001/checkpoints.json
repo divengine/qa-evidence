@@ -1,0 +1,19 @@
+{
+ "test": "acceptance/terminal/test_rt_001_start_edit_save_exit.py::test_start_edit_save_exit",
+ "checkpoints": [
+  {
+   "order": 1,
+   "name": "started",
+   "caption": "divide started in a real terminal with page.tpl",
+   "screen": "01-started.svg",
+   "text": "01-started.txt"
+  },
+  {
+   "order": 2,
+   "name": "saved",
+   "caption": "F2 saved World Hello, and divide said so",
+   "screen": "02-saved.svg",
+   "text": "02-saved.txt"
+  }
+ ]
+}

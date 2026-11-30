@@ -1,0 +1,40 @@
+  File  Edit  Search  Run  Debug  Git  Window  Tools  Options  Help                                                                         
+╔[■]════════════════════════════════════════════════════ flows/generate_php_dto.yml ══════════════════════════════════════════════════1═[▲]╗
+║ 1  # A generator: a PHP DTO class and its README from a JSON model, rendered by Div.                                                     ▲
+║ 2  # This Flow orders its stages; the work is in functions/ and the rules in templates/.                                                 ■
+║ 3  id: generate_php_dto                                                                                                                  ▒
+║ 4  description: A PHP DTO class and its README from model/package_info.json                                                              ▒
+║ 5  blocks:                                                                                                                               ▒
+║ 6    main:                                                                                                                               ▒
+║ 7      description: From the model to checked code and a report                                                                          ▒
+║ 8      steps:                                                                                                                            ▒
+║ 9        load:                                                                                                                           ▒
+║10          activity: load_model          # the model, and one hash of everything it depends on                                           ▒
+║11        validate:                                                                                                                       ▒
+║12          call: validate.               # back here only when the model is sound                                                        ▒
+║13        current:                                                                                                                        ▒
+║14          condition: outputs_current    # same inputs, outputs untouched since                                                          ▒
+║15          context: {regenerated: false}                                                                                                 ▒
+║16          jump: .verify                 # nothing to generate                                                                           ▒
+║17        generate:                                                                                                                       ▒
+║18          context: {regenerated: true}                                                                                                  ▒
+║19          call: generate.                                                                                                               ▒
+║20        verify:                                                                                                                         ▒
+║21          call: quality.lint                                                                                                            ▒
+║22        report:                                                                                                                         ▒
+║23          activity: write_report        # build/report.json                                                                             ▒
+║24    validate:                                                                                                                           ▒
+║25      description: The model's schema and identifiers                                                                                   ▒
+║26      steps:                                                                                                                            ▒
+║27        schema:                                                                                                                         ▒
+║28          module: validate                                                                                                              ▒
+║29          activity: schema                                                                                                              ▒
+║30        identifiers:                                                                                                                    ▒
+║31          module: validate                                                                                                              ▒
+║32          activity: identifiers                                                                                                         ▒
+║33        reject:                                                                                                                         ▒
+║34          module: validate                                                                                                              ▒
+║35          condition: has_problems                                                                                                       ▒
+║36          activity: reject              # ends the run in error, before anything is written                                             ▼
+└─   1:1 ═════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════─┘
+ F2 Save  F3 Open  Alt+F3 Close  F5 Zoom  F6 Next  F10 Menu  Alt+X Exit  │ YAML                                                             
