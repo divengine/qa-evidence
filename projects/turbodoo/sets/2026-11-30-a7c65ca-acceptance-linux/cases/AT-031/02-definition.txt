@@ -1,0 +1,44 @@
+  File  Edit  Search  Run  Git  Instances  Window  Options  Help                                                                                      
+┌[■]─────── project ──────1─[▲]┐╔[■]════════════════ library_web/views/library_book_views.xml ══════════════4═[▲]╗┌[■]── library_book_views.xml 2─[▲]┐
+│ » type to filter             │║ 1  <?xml version="1.0" encoding="utf-8"?>                                      ▲│  V view_library_book_list [librar│
+│▼ project                     │║ 2  <odoo>                                                                      ■│  V view_library_book_form [librar│
+│├ ► library_web ♦ 19.0.1.0.0  │║ 3      <record id="view_library_book_list" model="ir.ui.view">                 ▒│  V view_partner_form_books [res.p│
+│└ ► library_web_extra ♦ 19.0.1│║ 4          <field name="name">library.book.list</field>                        ▒│  X action_library_book [ir.action│
+│                              │║ 5          <field name="model">library.book</field>                            ▒│  U menu_library_root "Library"   │
+│                              │║ 6          <field name="arch" type="xml">                                      ▒│  U menu_library_book "Books" → ac│
+│                              │║ 7              <list>                                                          ▒│                                  │
+│                              │║ 8                  <field name="name"/>                                        ▒│                                  │
+│                              │║ 9                  <field name="author_id"/>                                   ▒│                                  │
+│                              │║10              </list>                                                         ▒│                                  │
+│                              │║11          </field>                                                            ▒│                                  │
+│                              │║12      </record>                                                               ▒│                                  │
+│                              │║13                                                                              ▒│                                  │
+│                              │║14      <record id="view_library_book_form" model="ir.ui.view">                 ▒│                                  │
+│                              │║15          <field name="name">library.book.form</field>                        ▒│                                  │
+│                              │║16          <field name="model">library.book</field>                            ▒│                                  │
+│                              │║17          <field name="arch" type="xml">                                      ▒│                                  │
+│                              │║18              <form>                                                          ▒│                                  │
+│                              │║19                  <sheet>                                                     ▒│                                  │
+│                              │║20                      <group>                                                 ▒│                                  │
+│                              │║21                          <field name="name"/>                                ▒│                                  │
+│                              │║22                          <field name="author_id"/>                           ▒│                                  │
+│                              │║23                          <field name="pages"/>                               ▒│                                  │
+│                              │║24                      </group>                                                ▒│                                  │
+│                              │║25                  </sheet>                                                    ▒│                                  │
+│                              │║26              </form>                                                         ▒│                                  │
+│                              │║27          </field>                                                            ▒│                                  │
+│                              │║28      </record>                                                               ▒│                                  │
+│                              │║29                                                                              ▒│                                  │
+│                              │║30      <record id="view_partner_form_books" model="ir.ui.view">                ▒│                                  │
+│                              │║31          <field name="name">res.partner.form.books</field>                   ▒│                                  │
+│                              │║32          <field name="model">res.partner</field>                             ▒│                                  │
+│                              │║33          <field name="inherit_id" ref="base.view_partner_form"/>             ▒│                                  │
+│                              │║34          <field name="arch" type="xml">                                      ▒│                                  │
+│                              │║35              <xpath expr="//field[@name='name']" position="after">           ▒│                                  │
+│                              │║36                  <field name="comment"/>                                     ▒│                                  │
+│                              │║37              </xpath>                                                        ▒│                                  │
+│                              │║38          </field>                                                            ▒│                                  │
+│                              │║39      </record>                                                               ▒│                                  │
+│                              │║40                                                                              ▼│                                  │
+└──────────────────────────────┘└─   14:39 ═══════◄■▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒►─┘└──────────────────────────────────┘
+ F2 Save  F3 Open  Ctrl+F Find  F5 Zoom  F6 Next  F10 Menu  Alt+X Exit  │ xml · /tmp/pytest-of-runner/pytest-0/test_outline_and_f12_from_inhe0/project

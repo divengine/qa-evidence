@@ -1,0 +1,34 @@
+  File  Edit  Search  Run  Git  Instances  Window  Options  Help                                                        
+┌[■]─────── project ──────1─[▲]┐╔[■]══════════════════ use.py ════════════════3═[▲]╗┌[■]───── Outline: use.py ────2─[▲]┐
+│ » type to filter             │║1  from fields_demo import Fields                 ║│  (no classes or functions)       │
+│▼ project                     │║2                                                 ║│                                  │
+│├ ► fields_demo.py            │║3  Fields.Char                                    ║│                                  │
+│└ ► use.py                    │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+│                              │║                                                  ║│                                  │
+└──────────────────────────────┘└─   3:12 ════════════════════════════════════════─┘└──────────────────────────────────┘
+ F2 Save  F3 Open  Ctrl+F Find  F5 Zoom  F6 Next  F10 Menu  Alt+X Exit  │ python · /tmp/pytest-of-runner/pytest-0/test_c

@@ -1,0 +1,44 @@
+  File  Edit  Search  Run  Git  Instances  Window  Options  Help                                                                            
+┌[■]─────── project ──────1─[▲]┐╔[■]════════════════ library/models/library_book.py ══════════════4═[▲]╗┌[■]─ Outline: library_book.py2─[▲]┐
+│ » type to filter             │║ 1  from odoo import fields, models                                   ║│▼ M LibraryBook [library.book]    │
+│▼ project                     │║ 2                                                                    ║│├   a _name = 'library.book'      │
+│└ ▼ library ♦ 19.0.1.0.0      │║ 3                                                                    ║│├   a _description = 'Library Book│
+│  ├ ► models                  │║ 4  class LibraryBook(models.Model):                                  ║│├   F name: Char                  │
+│  ├ ► security                │║ 5      _name = 'library.book'                                        ║│└   F active: Boolean             │
+│  ├ ► views                   │║ 6      _description = 'Library Book'                                 ║│                                  │
+│  ├ ► __init__.py             │║ 7                                                                    ║│                                  │
+│  └ ► __manifest__.py         │║ 8      name = fields.Char(required=True)                             ║│                                  │
+│                              │║ 9      active = fields.Boolean(default=True)                         ║│                                  │
+│                              │║10                                                                    ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+└──────────────────────────────┘└─   1:1 ═════════════════════════════════════════════════════════════─┘└──────────────────────────────────┘
+ F2 Save  F3 Open  Ctrl+F Find  F5 Zoom  F6 Next  F10 Menu  Alt+X Exit  │ python · /tmp/pytest-of-runner/pytest-0/test_new_module_wizard_pre

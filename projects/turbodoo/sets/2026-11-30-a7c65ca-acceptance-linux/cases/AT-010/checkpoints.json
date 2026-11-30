@@ -1,0 +1,26 @@
+{
+ "test": "acceptance/journeys/test_at_010_new_odoo_module.py::test_new_module_wizard_previews_then_writes",
+ "checkpoints": [
+  {
+   "order": 1,
+   "name": "wizard",
+   "caption": "File > New Odoo module, filled in",
+   "screen": "01-wizard.svg",
+   "text": "01-wizard.txt"
+  },
+  {
+   "order": 2,
+   "name": "preview",
+   "caption": "The preview lists every file; nothing is on disk yet",
+   "screen": "02-preview.svg",
+   "text": "02-preview.txt"
+  },
+  {
+   "order": 3,
+   "name": "generated",
+   "caption": "The module is written; its model is open in front",
+   "screen": "03-generated.svg",
+   "text": "03-generated.txt"
+  }
+ ]
+}

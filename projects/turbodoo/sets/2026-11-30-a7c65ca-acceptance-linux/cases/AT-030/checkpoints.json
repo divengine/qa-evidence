@@ -1,0 +1,19 @@
+{
+ "test": "acceptance/journeys/test_at_030_python_completion.py::test_completion_with_ctrl_space_and_the_menu",
+ "checkpoints": [
+  {
+   "order": 1,
+   "name": "ctrl-space",
+   "caption": "Ctrl+Space lists the names that begin with Ch",
+   "screen": "01-ctrl-space.svg",
+   "text": "01-ctrl-space.txt"
+  },
+  {
+   "order": 2,
+   "name": "accepted",
+   "caption": "Enter wrote Fields.Char, saved with F2",
+   "screen": "02-accepted.svg",
+   "text": "02-accepted.txt"
+  }
+ ]
+}

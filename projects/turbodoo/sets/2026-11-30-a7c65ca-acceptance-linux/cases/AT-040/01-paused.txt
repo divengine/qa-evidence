@@ -1,0 +1,44 @@
+  File  Edit  Search  Run  Git  Instances  Window  Options  Help                                                                                      
+┌[■]─────── project ──────1─[▲]┐╔[■]═══════════════════════════════ invoice.py ═════════════════════════════3═[▲]╗┌[■]──────── Call stack ──────5─[▲]┐
+│ » type to filter             │║ 1  import sys                                                                  ║│ » type to filter                 │
+│▼ project                     │║ 2                                                                              ║│► subtotal  invoice.py:5          │
+│└ ► invoice.py                │║ 3                                                                              ║│  total  invoice.py:12            │
+│                              │║ 4  def subtotal(quantity, price):                                              ║│  <module>  invoice.py:16         │
+│                              │║ 5      amount = quantity * price                                               ║│                                  │
+│                              │║ 6      return amount                                                           ║│                                  │
+│                              │║ 7                                                                              ║│                                  │
+│                              │║ 8                                                                              ║│                                  │
+│                              │║ 9  def total(lines):                                                           ║│                                  │
+│                              │║10      result = 0                                                              ║│                                  │
+│                              │║11      for quantity, price in lines:                                           ║│                                  │
+│                              │║12          result += subtotal(quantity, price)                                 ║│                                  │
+│                              │║13      return result                                                           ║└──────────────────────────────────┘
+│                              │║14                                                                              ║┌[■]──────── Variables ───────6─[▲]┐
+│                              │║15                                                                              ║│ » type to filter                 │
+│                              │║16  print("total", total([(2, 10), (3, 5)]))                                    ║│▼ Locals                          │
+│                              │║17  print("done", file=sys.stderr)                                              ║│    price = 10                    │
+│                              │║18                                                                              ║│    quantity = 2                  │
+│                              │║                                                                                ║│► Globals                         │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │└─   5:1 ═══════════════════════════════════════════════════════════════════════─┘│                                  │
+│                              │┌[■]───────────────────────────────── Output ───────────────────────────────4─[▲]┐│                                  │
+│                              ││ » type to filter                                                               ││                                  │
+│                              ││$ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python /tmp/pytest-of-runner/pytes││                                  │
+│                              ││                                                                                ││                                  │
+│                              ││                                                                                ││                                  │
+│                              ││                                                                                ││                                  │
+│                              ││                                                                                ││                                  │
+│                              ││                                                                                ││                                  │
+└──────────────────────────────┘└────────────────────────────────────────────────────────────────────────────────┘└──────────────────────────────────┘
+ F2 Save  F3 Open  Ctrl+F Find  F5 Zoom  F6 Next  F10 Menu  Alt+X Exit  │ Paused at invoice.py:5 · F7 · F8 · Shift+F8 step · Ctrl+F9 run · Ctrl+F2 res

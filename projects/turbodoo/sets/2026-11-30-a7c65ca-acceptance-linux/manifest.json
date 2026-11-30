@@ -1,0 +1,604 @@
+{
+  "manifest_version": 1,
+  "set": "2026-11-30-a7c65ca-acceptance-linux",
+  "project": "turbodoo",
+  "suite": "acceptance-linux",
+  "subject": {
+    "repository": "divengine/turbodoo",
+    "commit": "a7c65ca882a3fd627f12d880a5ef6a85d03e054e",
+    "ref": "main"
+  },
+  "catalogue": {
+    "repository": "divengine/turbodoo",
+    "path": "docs/acceptance-catalogue.md",
+    "commit": "a7c65ca882a3fd627f12d880a5ef6a85d03e054e"
+  },
+  "execution": {
+    "kind": "github-actions",
+    "repository": "divengine/turbodoo",
+    "workflow": "tests",
+    "run_id": 46345232454,
+    "run_attempt": 1,
+    "url": "https://github.com/divengine/turbodoo/actions/runs/46345232454",
+    "jobs": [
+      {
+        "name": "Acceptance journeys (Linux)",
+        "result": "success",
+        "url": "https://github.com/divengine/turbodoo/actions/runs/46345232454/job/141605970105"
+      },
+      {
+        "name": "Real terminal (Linux)",
+        "result": "success",
+        "url": "https://github.com/divengine/turbodoo/actions/runs/46345232454/job/141605970078"
+      }
+    ]
+  },
+  "environment": {
+    "os": "ubuntu-latest",
+    "python": "3.12.16",
+    "tools": {
+      "pytest": "9.2.0",
+      "tui-test": "0.1.1",
+      "psutil": "7.2.2"
+    }
+  },
+  "started_at": "2026-11-30T03:09:28Z",
+  "finished_at": "2026-11-30T03:10:20Z",
+  "result": "passed",
+  "supersedes": null,
+  "notes": "The acceptance tests of Turbodoo, run in CI on Linux in strict mode (push event). The screens are the run's acceptance-checkpoints and terminal-checkpoints artifacts, published as produced: each is a screen at a moment the scenario's own checks had just confirmed. The SVG screens name the FiraCode web font (SIL Open Font License 1.1) by URL; the font is not included. The journeys log also holds the checks of the tests' own support code (test_support_checks.py), which are not catalogue cases.",
+  "cases": [
+    {
+      "id": "AT-001",
+      "title": "Edit a file, save it, and find it saved when the folder is opened again",
+      "result": "passed",
+      "files": [
+        "logs/acceptance-journeys.txt",
+        "cases/AT-001/01-opened.svg",
+        "cases/AT-001/01-opened.txt",
+        "cases/AT-001/02-saved.svg",
+        "cases/AT-001/02-saved.txt",
+        "cases/AT-001/03-reopened.svg",
+        "cases/AT-001/03-reopened.txt",
+        "cases/AT-001/checkpoints.json"
+      ]
+    },
+    {
+      "id": "AT-010",
+      "title": "File > New Odoo module: the wizard, the preview, the module written and opened",
+      "result": "passed",
+      "files": [
+        "logs/acceptance-journeys.txt",
+        "cases/AT-010/01-wizard.svg",
+        "cases/AT-010/01-wizard.txt",
+        "cases/AT-010/02-preview.svg",
+        "cases/AT-010/02-preview.txt",
+        "cases/AT-010/03-generated.svg",
+        "cases/AT-010/03-generated.txt",
+        "cases/AT-010/checkpoints.json"
+      ]
+    },
+    {
+      "id": "AT-011",
+      "title": "Add a field to a model of an existing module: the diff first, the files changed only on Apply",
+      "result": "passed",
+      "files": [
+        "logs/acceptance-journeys.txt",
+        "cases/AT-011/01-fields.svg",
+        "cases/AT-011/01-fields.txt",
+        "cases/AT-011/02-diff.svg",
+        "cases/AT-011/02-diff.txt",
+        "cases/AT-011/03-applied.svg",
+        "cases/AT-011/03-applied.txt",
+        "cases/AT-011/checkpoints.json"
+      ]
+    },
+    {
+      "id": "AT-012",
+      "title": "Window > Odoo models: the modules, a model's fields and relations, and a field's source",
+      "result": "passed",
+      "files": [
+        "logs/acceptance-journeys.txt",
+        "cases/AT-012/01-modules.svg",
+        "cases/AT-012/01-modules.txt",
+        "cases/AT-012/02-unfolded.svg",
+        "cases/AT-012/02-unfolded.txt",
+        "cases/AT-012/03-source.svg",
+        "cases/AT-012/03-source.txt",
+        "cases/AT-012/checkpoints.json"
+      ]
+    },
+    {
+      "id": "AT-013",
+      "title": "``turbodoo addons``: the addons of a folder, read without running their manifests",
+      "result": "passed",
+      "files": [
+        "logs/acceptance-journeys.txt"
+      ]
+    },
+    {
+      "id": "AT-030",
+      "title": "Python completion through the language server, asked with Ctrl+Space and with Edit > Complete",
+      "result": "passed",
+      "files": [
+        "logs/acceptance-journeys.txt",
+        "cases/AT-030/01-ctrl-space.svg",
+        "cases/AT-030/01-ctrl-space.txt",
+        "cases/AT-030/02-accepted.svg",
+        "cases/AT-030/02-accepted.txt",
+        "cases/AT-030/checkpoints.json"
+      ]
+    },
+    {
+      "id": "AT-031",
+      "title": "Odoo frontend files: the Outline of an XML view and F12 from its ``inherit_id`` to the view it extends",
+      "result": "passed",
+      "files": [
+        "logs/acceptance-journeys.txt",
+        "cases/AT-031/01-outline.svg",
+        "cases/AT-031/01-outline.txt",
+        "cases/AT-031/02-definition.svg",
+        "cases/AT-031/02-definition.txt",
+        "cases/AT-031/checkpoints.json"
+      ]
+    },
+    {
+      "id": "AT-040",
+      "title": "Debug a Python script: a breakpoint, the stop, the call stack and variables, a step, the end",
+      "result": "passed",
+      "files": [
+        "logs/acceptance-journeys.txt",
+        "cases/AT-040/01-paused.svg",
+        "cases/AT-040/01-paused.txt",
+        "cases/AT-040/02-ended.svg",
+        "cases/AT-040/02-ended.txt",
+        "cases/AT-040/checkpoints.json"
+      ]
+    },
+    {
+      "id": "AT-050",
+      "title": "Instances > Workspace creates a workspace in the open folder, with its addon folders",
+      "result": "passed",
+      "files": [
+        "logs/acceptance-journeys.txt",
+        "cases/AT-050/01-no-workspace.svg",
+        "cases/AT-050/01-no-workspace.txt",
+        "cases/AT-050/02-workspace.svg",
+        "cases/AT-050/02-workspace.txt",
+        "cases/AT-050/checkpoints.json"
+      ]
+    },
+    {
+      "id": "RT-001",
+      "title": "turbodoo starts in a real terminal, takes keys, saves and exits cleanly",
+      "result": "passed",
+      "files": [
+        "logs/real-terminal.txt",
+        "cases/RT-001/01-started.svg",
+        "cases/RT-001/01-started.txt",
+        "cases/RT-001/02-saved.svg",
+        "cases/RT-001/02-saved.txt",
+        "cases/RT-001/checkpoints.json"
+      ]
+    },
+    {
+      "id": "RT-002",
+      "title": "Exiting turbodoo stops what it started: no hang, no process left",
+      "result": "passed",
+      "files": [
+        "logs/real-terminal.txt",
+        "cases/RT-002/01-running.svg",
+        "cases/RT-002/01-running.txt",
+        "cases/RT-002/checkpoints.json"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "logs/acceptance-journeys.txt",
+      "description": "The pytest -v session of the Acceptance journeys (Linux) job, cut from the run's public log",
+      "sha256": "1145c12867a97acd0e757ebef0b41bbcfd37eeb9d55f3c385e35dd3488a70cc3",
+      "bytes": 1953,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/AT-001/01-opened.svg",
+      "description": "Checkpoint 1, opened: Turbodoo opened hello.py in its folder (screen as SVG (Textual's or tui-test's export))",
+      "sha256": "cf9fd3765e032840af1bbe8aab65381fe282ef0889fd033018408933759712f3",
+      "bytes": 75090,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "cases/AT-001/01-opened.txt",
+      "description": "Checkpoint 1, opened: Turbodoo opened hello.py in its folder (screen as text)",
+      "sha256": "a0bd6e3052632e24d17e159f9bbc40e584d820dbcc833e848fc1cedacf0b66f7",
+      "bytes": 6665,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/AT-001/02-saved.svg",
+      "description": "Checkpoint 2, saved: F2 saved the new first line to hello.py (screen as SVG (Textual's or tui-test's export))",
+      "sha256": "7a281e2696236a27f7fbb5f79156e6330a85684a4cbf5f864ed7c83efd892dee",
+      "bytes": 85552,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "cases/AT-001/02-saved.txt",
+      "description": "Checkpoint 2, saved: F2 saved the new first line to hello.py (screen as text)",
+      "sha256": "4e87bf60de171a90e957a279cac1f599d3344642d039f7a74701a1ab964d81db",
+      "bytes": 4844,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/AT-001/03-reopened.svg",
+      "description": "Checkpoint 3, reopened: Opened again, hello.py shows the saved line, with no unsaved mark (screen as SVG (Textual's or tui-test's export))",
+      "sha256": "bbfd6b3e74360456379c43bee1ba356aaa662b31957053c64860a48a68f9a866",
+      "bytes": 85796,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "cases/AT-001/03-reopened.txt",
+      "description": "Checkpoint 3, reopened: Opened again, hello.py shows the saved line, with no unsaved mark (screen as text)",
+      "sha256": "17a8e07df3a79e1a219dfbc438c9cd72c4e4612876cb23efb091dc76b8b464b7",
+      "bytes": 4857,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/AT-001/checkpoints.json",
+      "description": "The checkpoints' order, names and captions",
+      "sha256": "db9758a33cf086807bff0ffaa728cf48a3d0401aa67ad4e73759ede0b374743a",
+      "bytes": 620,
+      "media_type": "application/json"
+    },
+    {
+      "path": "cases/AT-010/01-wizard.svg",
+      "description": "Checkpoint 1, wizard: File > New Odoo module, filled in (screen as SVG (Textual's or tui-test's export))",
+      "sha256": "5283546f34dd16244fa3a2f30fd0715e9c2a61985675c61d60caf762efd0defc",
+      "bytes": 174035,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "cases/AT-010/01-wizard.txt",
+      "description": "Checkpoint 1, wizard: File > New Odoo module, filled in (screen as text)",
+      "sha256": "882bd0fe6bf5401221853ca9f69ce0f9cd70b0220f8f3a5bb4e48cd151497909",
+      "bytes": 9395,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/AT-010/02-preview.svg",
+      "description": "Checkpoint 2, preview: The preview lists every file; nothing is on disk yet (screen as SVG (Textual's or tui-test's export))",
+      "sha256": "7ee017edd0e62f6578c88d14e4fb0ae0e3a0b29c012e718b2f25d792434e1665",
+      "bytes": 104986,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "cases/AT-010/02-preview.txt",
+      "description": "Checkpoint 2, preview: The preview lists every file; nothing is on disk yet (screen as text)",
+      "sha256": "5c47c6fa520f684016e2a8f67da7f8271b89a4ad6bc17a7275fed2534a39ea52",
+      "bytes": 8343,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/AT-010/03-generated.svg",
+      "description": "Checkpoint 3, generated: The module is written; its model is open in front (screen as SVG (Textual's or tui-test's export))",
+      "sha256": "e2cf920bab9afdc669c8439f1ed69cd2764619a927bd94fe60a2183e3d4af524",
+      "bytes": 127126,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "cases/AT-010/03-generated.txt",
+      "description": "Checkpoint 3, generated: The module is written; its model is open in front (screen as text)",
+      "sha256": "9e7b638edc3009f42c7eaac795aa6f49900739a1eaeefa6ecad3d43ed5dcd937",
+      "bytes": 7110,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/AT-010/checkpoints.json",
+      "description": "The checkpoints' order, names and captions",
+      "sha256": "fad91a04443fb95811eaf82128ea60ef7b8a0ffa6c63fd26a755bdfb0e694b87",
+      "bytes": 638,
+      "media_type": "application/json"
+    },
+    {
+      "path": "cases/AT-011/01-fields.svg",
+      "description": "Checkpoint 1, fields: File > Add fields to model: isbn, a Char, added to the list (screen as SVG (Textual's or tui-test's export))",
+      "sha256": "41712bf15d5a76c68713bf9f4c49cceda1c075845b616f9229c234a3a6b958f4",
+      "bytes": 161629,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "cases/AT-011/01-fields.txt",
+      "description": "Checkpoint 1, fields: File > Add fields to model: isbn, a Char, added to the list (screen as text)",
+      "sha256": "1caa3986e6a7f194813d1b7fd023074ce72484ac3103d67354639e18a49d0916",
+      "bytes": 7285,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/AT-011/02-diff.svg",
+      "description": "Checkpoint 2, diff: The changes as a unified diff; nothing is written yet (screen as SVG (Textual's or tui-test's export))",
+      "sha256": "60dbd78c4034e500a2d83203392583793612de07bd138f59fda9df739a6ec635",
+      "bytes": 136190,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "cases/AT-011/02-diff.txt",
+      "description": "Checkpoint 2, diff: The changes as a unified diff; nothing is written yet (screen as text)",
+      "sha256": "25f5b15bd14629eeffeeac96c9a9d7d3c0a070cd19753100516d46561852903a",
+      "bytes": 7413,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/AT-011/03-applied.svg",
+      "description": "Checkpoint 3, applied: Applied: the model's file has the field, and the editor shows it (screen as SVG (Textual's or tui-test's export))",
+      "sha256": "35fa3799d23a1f949e851211c65c889eccbb513954ba95ba39d683dc608b1953",
+      "bytes": 125062,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "cases/AT-011/03-applied.txt",
+      "description": "Checkpoint 3, applied: Applied: the model's file has the field, and the editor shows it (screen as text)",
+      "sha256": "51ba919f60aa0f04be9cf5a5e8c2d26937d5898e8a565f57ae41fd2b74aee0bf",
+      "bytes": 7089,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/AT-011/checkpoints.json",
+      "description": "The checkpoints' order, names and captions",
+      "sha256": "f08038bdccb1e1bb06aa82cc2ca98588fe2900f312d810ce82fe59e3154ec7aa",
+      "bytes": 659,
+      "media_type": "application/json"
+    },
+    {
+      "path": "cases/AT-012/01-modules.svg",
+      "description": "Checkpoint 1, modules: Window > Odoo models: the modules and the models they define or extend (screen as SVG (Textual's or tui-test's export))",
+      "sha256": "1f936547c4466b8b2ce60231d8def9a44c5ce2e7a153e5b68fd8888778b21f89",
+      "bytes": 107851,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "cases/AT-012/01-modules.txt",
+      "description": "Checkpoint 1, modules: Window > Odoo models: the modules and the models they define or extend (screen as text)",
+      "sha256": "e9709fdec0d0d95fd13c3df5c4b4811f591a25a0505e757d48a247254129bef0",
+      "bytes": 7650,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/AT-012/02-unfolded.svg",
+      "description": "Checkpoint 2, unfolded: library.book unfolded: its fields, its extender and its relations (screen as SVG (Textual's or tui-test's export))",
+      "sha256": "a9065fc8ee7b6f7055792953089d92e98bec0928fedcd55b8fd6ebb3641d23f8",
+      "bytes": 112956,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "cases/AT-012/02-unfolded.txt",
+      "description": "Checkpoint 2, unfolded: library.book unfolded: its fields, its extender and its relations (screen as text)",
+      "sha256": "a245fb61c317ce48d9526e29f5ad3a13001e26b5fa28b4bc33a23d4c165d6c30",
+      "bytes": 7676,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/AT-012/03-source.svg",
+      "description": "Checkpoint 3, source: Enter opened the model's source (screen as SVG (Textual's or tui-test's export))",
+      "sha256": "dd49d5a632827af7fc9bebb35bfd27e339f3cecf13c4587330dac479ffb40a46",
+      "bytes": 139002,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "cases/AT-012/03-source.txt",
+      "description": "Checkpoint 3, source: Enter opened the model's source (screen as text)",
+      "sha256": "f7e9bb8c81d6e97385039abb699cf3b66ba8f130cb288f30486cf9e6f3e92120",
+      "bytes": 7618,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/AT-012/checkpoints.json",
+      "description": "The checkpoints' order, names and captions",
+      "sha256": "089fe8e895fdd708ffe61727d677fa63fcd37b60e74735aa2010661fce5b8960",
+      "bytes": 657,
+      "media_type": "application/json"
+    },
+    {
+      "path": "cases/AT-030/01-ctrl-space.svg",
+      "description": "Checkpoint 1, ctrl-space: Ctrl+Space lists the names that begin with Ch (screen as SVG (Textual's or tui-test's export))",
+      "sha256": "59cd0bbfbde304daaa9ade116de31a46f4ac25050d045fcd642c129707e9cf7d",
+      "bytes": 91574,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "cases/AT-030/01-ctrl-space.txt",
+      "description": "Checkpoint 1, ctrl-space: Ctrl+Space lists the names that begin with Ch (screen as text)",
+      "sha256": "6a633f1386746b6527135a564a8544ebc3dba68069e83bd099d12ea711abb753",
+      "bytes": 4933,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/AT-030/02-accepted.svg",
+      "description": "Checkpoint 2, accepted: Enter wrote Fields.Char, saved with F2 (screen as SVG (Textual's or tui-test's export))",
+      "sha256": "4608b371410d67bd0790eae653cc35cd8caf143d028dbb2bd600120c75e30587",
+      "bytes": 87775,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "cases/AT-030/02-accepted.txt",
+      "description": "Checkpoint 2, accepted: Enter wrote Fields.Char, saved with F2 (screen as text)",
+      "sha256": "eb309ac16747e5a13b04a87e7218bd63e83c1793f0653aa138b157363fffe654",
+      "bytes": 4854,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/AT-030/checkpoints.json",
+      "description": "The checkpoints' order, names and captions",
+      "sha256": "b32b7c28ef8c9a3bd5605e58b531a1be7a046c353e70dbeaa0f80bf4598ac34e",
+      "bytes": 476,
+      "media_type": "application/json"
+    },
+    {
+      "path": "cases/AT-031/01-outline.svg",
+      "description": "Checkpoint 1, outline: The Outline of an XML view that inherits another module's view (screen as SVG (Textual's or tui-test's export))",
+      "sha256": "2a4742358a5c36339efcbdbffaf745a18dc955f8a9b4707a277a794072cbd30d",
+      "bytes": 146169,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "cases/AT-031/01-outline.txt",
+      "description": "Checkpoint 1, outline: The Outline of an XML view that inherits another module's view (screen as text)",
+      "sha256": "7cf55a554e26f829555f89d5f83335f1ace6e86998276022234929a1ddd7ce39",
+      "bytes": 9951,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/AT-031/02-definition.svg",
+      "description": "Checkpoint 2, definition: F12 opened the view it inherits, in library_web (screen as SVG (Textual's or tui-test's export))",
+      "sha256": "3160ae3c8cd1c6218724f5d73569b2262eae60759186240955aa659af6359422",
+      "bytes": 208978,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "cases/AT-031/02-definition.txt",
+      "description": "Checkpoint 2, definition: F12 opened the view it inherits, in library_web (screen as text)",
+      "sha256": "1023660f7bb577dcbe7f06da9e090f2a145ee39a090b35bffe49ba6dcf158066",
+      "bytes": 7546,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/AT-031/checkpoints.json",
+      "description": "The checkpoints' order, names and captions",
+      "sha256": "87c2672de4bb0e62874644bdcf4b1dce2aaa41568cd5fc99cc81df335e465f9b",
+      "bytes": 493,
+      "media_type": "application/json"
+    },
+    {
+      "path": "cases/AT-040/01-paused.svg",
+      "description": "Checkpoint 1, paused: Stopped at the breakpoint: the call stack and the variables (screen as SVG (Textual's or tui-test's export))",
+      "sha256": "3adb56773a85455d7cf0a8c324fb22e37e63e1ffc91a14e35c17956d7199e2f7",
+      "bytes": 135190,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "cases/AT-040/01-paused.txt",
+      "description": "Checkpoint 1, paused: Stopped at the breakpoint: the call stack and the variables (screen as text)",
+      "sha256": "af41d75641b57f3da8d6b5cf2abd8f42b3e3c487c0a65f6df80068d2eb0f6cbd",
+      "bytes": 8035,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/AT-040/02-ended.svg",
+      "description": "Checkpoint 2, ended: The program ran to its end; the Output shows what it printed (screen as SVG (Textual's or tui-test's export))",
+      "sha256": "0cd3ce1e8cd420ed26d217034938824a01382039c4b9dc5a27a98486f42d8f88",
+      "bytes": 135902,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "cases/AT-040/02-ended.txt",
+      "description": "Checkpoint 2, ended: The program ran to its end; the Output shows what it printed (screen as text)",
+      "sha256": "d610e15cc33843333385a0483864de3bfba7e0b5c3b19f3c5daa2e889aa918c5",
+      "bytes": 8026,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/AT-040/checkpoints.json",
+      "description": "The checkpoints' order, names and captions",
+      "sha256": "8729df57178d36b63140f6ef92541f3b045d47a36616a0a3b37864e5304a7eaf",
+      "bytes": 463,
+      "media_type": "application/json"
+    },
+    {
+      "path": "cases/AT-050/01-no-workspace.svg",
+      "description": "Checkpoint 1, no-workspace: Instances > Workspace: no workspace yet, Create workspace offered (screen as SVG (Textual's or tui-test's export))",
+      "sha256": "c0dbf66c76d8593290f78fb05cb8c5eab1c2e24a984df768cbd011a4f7f79d33",
+      "bytes": 100908,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "cases/AT-050/01-no-workspace.txt",
+      "description": "Checkpoint 1, no-workspace: Instances > Workspace: no workspace yet, Create workspace offered (screen as text)",
+      "sha256": "86e8038c86e7eaf92d2ef3996ec8916291e8badd87f590ea6f26b051f4066028",
+      "bytes": 8893,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/AT-050/02-workspace.svg",
+      "description": "Checkpoint 2, workspace: The workspace acme, with its addon folder (screen as SVG (Textual's or tui-test's export))",
+      "sha256": "a547dd2a7ea670081e626226512422b33d551baff017d25bd0bddc44f962b138",
+      "bytes": 103122,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "cases/AT-050/02-workspace.txt",
+      "description": "Checkpoint 2, workspace: The workspace acme, with its addon folder (screen as text)",
+      "sha256": "6de409c7a0b28523eda24c92263154d9ffb42a233009135bf686338b248a75fc",
+      "bytes": 8879,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/AT-050/checkpoints.json",
+      "description": "The checkpoints' order, names and captions",
+      "sha256": "ffc6a2ca98178658ea8d36b4609ce89766ee2cdd484003cc9f8a3512cc5ff40a",
+      "bytes": 505,
+      "media_type": "application/json"
+    },
+    {
+      "path": "logs/real-terminal.txt",
+      "description": "The pytest -v session of the Real terminal (Linux) job, cut from the run's public log",
+      "sha256": "6c4fee801a98f01bdbef5106fb3db6f681f0605115dacded0a6d98df5a7aad4e",
+      "bytes": 857,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/RT-001/01-started.svg",
+      "description": "Checkpoint 1, started: turbodoo started in a real terminal with hello.py (screen as SVG (Textual's or tui-test's export))",
+      "sha256": "ec179fa76d057ae20048ce0efc468c5f3de26667aa764759d896129a73a78d72",
+      "bytes": 20713,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "cases/RT-001/01-started.txt",
+      "description": "Checkpoint 1, started: turbodoo started in a real terminal with hello.py (screen as text)",
+      "sha256": "4ee8c384a0e421ceed5332823d6a3bd12d2d58acec2fd4c9d6c183ea243f4e3c",
+      "bytes": 2358,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/RT-001/02-saved.svg",
+      "description": "Checkpoint 2, saved: F2 saved the new line, and turbodoo said so (screen as SVG (Textual's or tui-test's export))",
+      "sha256": "077aa23b02d3d27848896b66ba184d3706a94a0bac24ee91305f22e46b3d56fa",
+      "bytes": 22055,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "cases/RT-001/02-saved.txt",
+      "description": "Checkpoint 2, saved: F2 saved the new line, and turbodoo said so (screen as text)",
+      "sha256": "9203c748211954580263d39a054ffabaf946d43b46438c3f70a7033048c4167d",
+      "bytes": 2277,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/RT-001/checkpoints.json",
+      "description": "The checkpoints' order, names and captions",
+      "sha256": "9e1a54aa02a67b23a7a9ea17f4343bc051bb2f65b6a8b74e7befdc6952c35caf",
+      "bytes": 451,
+      "media_type": "application/json"
+    },
+    {
+      "path": "cases/RT-002/01-running.svg",
+      "description": "Checkpoint 1, running: loop.py runs under the debugger; its output shows (screen as SVG (Textual's or tui-test's export))",
+      "sha256": "e82e2b3a14b7361f39ac6c03af4f6198abb58a32d81967b7fdb21ebd78612c31",
+      "bytes": 26341,
+      "media_type": "image/svg+xml"
+    },
+    {
+      "path": "cases/RT-002/01-running.txt",
+      "description": "Checkpoint 1, running: loop.py runs under the debugger; its output shows (screen as text)",
+      "sha256": "b02168f4272e27b8405d2a7fdea8923edc76f415aab33e13d9ec45d8953af804",
+      "bytes": 2448,
+      "media_type": "text/plain"
+    },
+    {
+      "path": "cases/RT-002/checkpoints.json",
+      "description": "The checkpoints' order, names and captions",
+      "sha256": "045a1a2d3a7c63bc27214cc2f0c02c378d547723acfcfe5f941637983fd67d86",
+      "bytes": 324,
+      "media_type": "application/json"
+    }
+  ]
+}

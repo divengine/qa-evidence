@@ -1,0 +1,24 @@
+  File  Edit  Search  Run  Git  Instances  Window  Options  Help
+┌[■]─────── project ──────1─[▲]┐┌[■]────────┌[■]──────── Call stack ──────5─[▲]┐
+│ » type to filter             ││1  import t│ » type to filter                 │
+│▼ project                     ││2          │(not running)                     │
+│└ ► loop.py                   ││3  n = 0   │                                  │
+│                              ││4  while Tr│                                  │
+│                              ││5      n +=│                                  │
+│                              ││6      prin└──────────────────────────────────┘
+│                              ││7      time╔[■]════════ Variables ═══════6═[▲]╗
+│                              ││8          ║ » type to filter                 ║
+│                              ││           ║(not running)                     ║
+│                              ││           ║                                  ║
+│                              ││           ║                                  ║
+│                              │└─   1:1 ───║                                  ║
+│                              │┌[■]────────║                                  ║
+│                              ││ » type to ║                                  ║
+│                              ││$ /opt/host║                                  ║
+│                              ││tick 1     ║                                  ║
+│                              ││tick 2     ║                                  ║
+│                              ││tick 3     ║                                  ║
+│                              ││      ▌                                       ║
+│                              ││      ▌ basedpyright is ready                 ║
+└──────────────────────────────┘└──────▌                                      ─┘
+ F2 Save  F3 Open  Ctrl+F Find  F5 Zoom  F6 Next  F10 Menu  Alt+X Exit  │ Runnin

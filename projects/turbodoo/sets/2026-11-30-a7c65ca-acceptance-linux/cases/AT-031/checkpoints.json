@@ -1,0 +1,19 @@
+{
+ "test": "acceptance/journeys/test_at_031_frontend_navigation.py::test_outline_and_f12_from_inherit_id",
+ "checkpoints": [
+  {
+   "order": 1,
+   "name": "outline",
+   "caption": "The Outline of an XML view that inherits another module's view",
+   "screen": "01-outline.svg",
+   "text": "01-outline.txt"
+  },
+  {
+   "order": 2,
+   "name": "definition",
+   "caption": "F12 opened the view it inherits, in library_web",
+   "screen": "02-definition.svg",
+   "text": "02-definition.txt"
+  }
+ ]
+}

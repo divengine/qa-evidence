@@ -1,0 +1,26 @@
+{
+ "test": "acceptance/journeys/test_at_011_add_fields.py::test_add_a_field_with_a_preview_then_apply",
+ "checkpoints": [
+  {
+   "order": 1,
+   "name": "fields",
+   "caption": "File > Add fields to model: isbn, a Char, added to the list",
+   "screen": "01-fields.svg",
+   "text": "01-fields.txt"
+  },
+  {
+   "order": 2,
+   "name": "diff",
+   "caption": "The changes as a unified diff; nothing is written yet",
+   "screen": "02-diff.svg",
+   "text": "02-diff.txt"
+  },
+  {
+   "order": 3,
+   "name": "applied",
+   "caption": "Applied: the model's file has the field, and the editor shows it",
+   "screen": "03-applied.svg",
+   "text": "03-applied.txt"
+  }
+ ]
+}
