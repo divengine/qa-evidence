@@ -1,0 +1,26 @@
+{
+ "test": "acceptance/journeys/test_at_012_odoo_models.py::test_models_window_to_a_fields_source",
+ "checkpoints": [
+  {
+   "order": 1,
+   "name": "modules",
+   "caption": "Window > Odoo models: the modules and the models they define or extend",
+   "screen": "01-modules.svg",
+   "text": "01-modules.txt"
+  },
+  {
+   "order": 2,
+   "name": "unfolded",
+   "caption": "library.book unfolded: its fields, its extender and its relations",
+   "screen": "02-unfolded.svg",
+   "text": "02-unfolded.txt"
+  },
+  {
+   "order": 3,
+   "name": "source",
+   "caption": "Enter opened the model's source",
+   "screen": "03-source.svg",
+   "text": "03-source.txt"
+  }
+ ]
+}

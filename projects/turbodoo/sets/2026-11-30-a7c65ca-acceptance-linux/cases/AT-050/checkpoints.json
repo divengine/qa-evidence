@@ -1,0 +1,19 @@
+{
+ "test": "acceptance/journeys/test_at_050_create_a_workspace.py::test_create_a_workspace_and_read_it_back",
+ "checkpoints": [
+  {
+   "order": 1,
+   "name": "no-workspace",
+   "caption": "Instances > Workspace: no workspace yet, Create workspace offered",
+   "screen": "01-no-workspace.svg",
+   "text": "01-no-workspace.txt"
+  },
+  {
+   "order": 2,
+   "name": "workspace",
+   "caption": "The workspace acme, with its addon folder",
+   "screen": "02-workspace.svg",
+   "text": "02-workspace.txt"
+  }
+ ]
+}

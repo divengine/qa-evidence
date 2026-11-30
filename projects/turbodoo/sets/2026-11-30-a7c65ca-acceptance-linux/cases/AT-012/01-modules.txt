@@ -1,0 +1,44 @@
+  File  Edit  Search  Run  Git  Instances  Window  Options  Help                                                                                      
+┌[■]─────── project ──────1─[▲]┐╔[■]════════════════════════════ Models: project ═══════════════════════════3═[▲]╗┌[■]───────── Outline ────────2─[▲]┐
+│ » type to filter             │║ » type to filter                                                               ║│  (no file open)                  │
+│▼ project                     │║► # library  2 defined, 0 extended                                              ║│                                  │
+│├ ► library ♦                 │║► # library_extra  0 defined, 1 extended                                        ║│                                  │
+│└ ► library_extra ♦           │║  2 models, 0 only extended, 0 unresolved · read in 0.0 s                       ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+└──────────────────────────────┘└─══════════════════════════════════════════════════════════════════════════════─┘└──────────────────────────────────┘
+ F2 Save  F3 Open  Ctrl+F Find  F5 Zoom  F6 Next  F10 Menu  Alt+X Exit  │ Enter source · Right unfold: fields, extenders, relations · type to filter ·

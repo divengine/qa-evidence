@@ -1,0 +1,44 @@
+  File  Edit  Search  Run  Git  Instances  Window  Options  Help                                                                            
+┌[■]─────── project ──────1─[▲]┐╔[■]════════════════ library/models/library_book.py ══════════════3═[▲]╗┌[■]─ Outline: library_book.py2─[▲]┐
+│ » type to filter             │║ 1  from odoo import fields, models                                   ║│▼ M LibraryBook [library.book]    │
+│▼ project╔[■]═════════════════════════════════════════════ Add fields: preview ═════════════════════════════════════════════════╗ok'      │
+│└ ► libra║ 2 files changed and 0 new in /tmp/pytest-of-runner/pytest-0/test_add_a_field_with_a_previe0/project/library; only    ║rary Book│
+│         ║ Apply writes, and only files still as shown here.                                                                    ║         │
+│         ║  M models/library_book.py  +1 -0                                                                                     ║         │
+│         ║       @@ -7 +7 @@                                                                                                    ║         │
+│         ║  7  7                                                                                                                ║         │
+│         ║  8  8       name = fields.Char(required=True)                                                                        ║         │
+│         ║  9  9       active = fields.Boolean(default=True)                                                                    ║         │
+│         ║    10 +     isbn = fields.Char()                                                                                     ║         │
+│         ║  M views/library_book_views.xml  +2 -0                                                                               ║         │
+│         ║       @@ -6 +6 @@                                                                                                    ║         │
+│         ║  6  6           <field name="arch" type="xml">                                                                       ║         │
+│         ║  7  7               <list string="Library Book">                                                                     ║         │
+│         ║  8  8                   <field name="name"/>                                                                         ║         │
+│         ║     9 +                 <field name="isbn"/>                                                                         ║         │
+│         ║  9 10               </list>                                                                                          ║         │
+│         ║ 10 11           </field>                                                                                             ║         │
+│         ║ 11 12       </record>                                                                                                ║         │
+│         ║       @@ -19 +20 @@                                                                                                  ║         │
+│         ║ 19 20                       <group>                                                                                  ║         │
+│         ║ 20 21                           <field name="name"/>                                                                 ║         │
+│         ║ 21 22                           <field name="active" invisible="1"/>                                                 ║         │
+│         ║    23 +                         <field name="isbn"/>                                                                 ║         │
+│         ║ 22 24                       </group>                                                                                 ║         │
+│         ║ 23 25                   </sheet>                                                                                     ║         │
+│         ║ 24 26               </form>                                                                                          ║         │
+│         ║                                                                                                                      ║         │
+│         ║                                                                                                                      ║         │
+│         ║                                                                                                                      ║         │
+│         ║                                                                                                                      ║         │
+│         ║                                                                                                                      ║         │
+│         ║                                                                                                                      ║         │
+│         ║                                                                                                                      ║         │
+│         ║                                                                                                                      ║         │
+│         ║                                                                                                                      ║         │
+│         ║                                            Apply  ▄    Back  ▄    Cancel  ▄                                          ║         │
+│         ║                                           ▀▀▀▀▀▀▀▀▀   ▀▀▀▀▀▀▀▀   ▀▀▀▀▀▀▀▀▀▀                                          ║         │
+│         ╚══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝         │
+│                              │║                                                                      ║│                                  │
+└──────────────────────────────┘└─   1:1 ═════════════════════════════════════════════════════════════─┘└──────────────────────────────────┘
+ F2 Save  F3 Open  Ctrl+F Find  F5 Zoom  F6 Next  F10 Menu  Alt+X Exit  │ error: Import "odoo" could not be resolved (basedpyright)         

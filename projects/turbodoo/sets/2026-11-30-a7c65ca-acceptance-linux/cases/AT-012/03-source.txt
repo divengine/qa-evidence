@@ -1,0 +1,44 @@
+  File  Edit  Search  Run  Git  Instances  Window  Options  Help                                                                                      
+┌[■]─────── project ──────1─[▲]┐╔[■]═════════════════════════ library/models/book.py ═══════════════════════4═[▲]╗┌[■]───── Outline: book.py ───2─[▲]┐
+│ » type to filter             │║ 1  from odoo import fields, models                                             ║│▼ M LibraryBook [library.book]    │
+│▼ project                     │║ 2                                                                              ║│├   a _name = 'library.book'      │
+│├ ► library ♦                 │║ 3                                                                              ║│├   a _description = 'Book'       │
+│└ ► library_extra ♦           │║ 4  class LibraryBook(models.Model):                                            ║│├   F name: Char                  │
+│                              │║ 5      _name = "library.book"                                                  ║│└   F author_id: Many2one → librar│
+│                              │║ 6      _description = "Book"                                                   ║│▼ M LibraryAuthor [library.author]│
+│                              │║ 7                                                                              ║│├   a _name = 'library.author'    │
+│                              │║ 8      name = fields.Char("Title", required=True)                              ║│├   a _description = 'Author'     │
+│                              │║ 9      author_id = fields.Many2one("library.author", string="Author")          ║│├   F name: Char                  │
+│                              │║10                                                                              ║│└   F book_ids: One2many → library│
+│                              │║11                                                                              ║│                                  │
+│                              │║12  class LibraryAuthor(models.Model):                                          ║│                                  │
+│                              │║13      _name = "library.author"                                                ║│                                  │
+│                              │║14      _description = "Author"                                                 ║│                                  │
+│                              │║15                                                                              ║│                                  │
+│                              │║16      name = fields.Char()                                                    ║│                                  │
+│                              │║17      book_ids = fields.One2many("library.book", "author_id")                 ║│                                  │
+│                              │║18                                                                              ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+│                              │║                                                                                ║│                                  │
+└──────────────────────────────┘└─   4:18 ══════════════════════════════════════════════════════════════════════─┘└──────────────────────────────────┘
+ F2 Save  F3 Open  Ctrl+F Find  F5 Zoom  F6 Next  F10 Menu  Alt+X Exit  │ python · /tmp/pytest-of-runner/pytest-0/test_models_window_to_a_fields0/proj

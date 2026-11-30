@@ -1,0 +1,44 @@
+  File  Edit  Search  Run  Git  Instances  Window  Options  Help                                                                            
+┌[■]─────── project ──────1─[▲]┐╔[■]════════════════ library/models/library_book.py ══════════════3═[▲]╗┌[■]─ Outline: library_book.py2─[▲]┐
+│ » type to filter             │║ 1  from odoo import fields, models                                   ║│▼ M LibraryBook [library.book]    │
+│▼ project                     │║ 2                                                                    ║│├   a _name = 'library.book'      │
+│└ ► library ♦ 19.0.1.0.0      │║ 3                                                                    ║│├   a _description = 'Library Book│
+│                           ╔[■]════════════════════ Add fields: models/library_book.py ═══════════════════════╗ame: Char                  │
+│                           ║ Class                                                                            ║ctive: Boolean             │
+│                           ║ (•) LibraryBook (library.book)                                                   ║                           │
+│                           ║ Name                                   Label                                     ║                           │
+│                           ║ Type                                                                             ║                           │
+│                           ║ (•) Char       ( ) Float      ( ) Datetime   ( ) One2many                        ║                           │
+│                           ║ ( ) Text       ( ) Boolean    ( ) Selection  ( ) Many2many                       ║                           │
+│                           ║ ( ) Integer    ( ) Date       ( ) Many2one                                       ║                           │
+│                           ║ (•) Stored value  ( ) Related       ( ) Computed                                 ║                           │
+│                           ║ Comodel (relations: res.partner)                                                 ║                           │
+│                           ║                                                                                  ║                           │
+│                           ║ Inverse field (One2many: order_id)                                               ║                           │
+│                           ║                                                                                  ║                           │
+│                           ║ Selection keys (draft:Draft, done:Done)                                          ║                           │
+│                           ║                                                                                  ║                           │
+│                           ║ Related path, or compute dependencies (partner_id.name)                          ║                           │
+│                           ║                                                                                  ║                           │
+│                           ║ [ ] Required                                                                     ║                           │
+│                           ║ [X] Add to the form and list views when they are found                           ║                           │
+│                           ║ To add: isbn (Char)                                                              ║                           │
+│                           ║                                                                                  ║                           │
+│                           ║                                                                                  ║                           │
+│                           ║ isbn kept. Type the next one, or Preview.                                        ║                           │
+│                           ║                                                                                  ║                           │
+│                           ║                                                                                  ║                           │
+│                           ║                       Add field  ▄    Preview  ▄    Cancel  ▄                    ║                           │
+│                           ║                      ▀▀▀▀▀▀▀▀▀▀▀▀▀   ▀▀▀▀▀▀▀▀▀▀▀   ▀▀▀▀▀▀▀▀▀▀                    ║                           │
+│                           ║                                                                                  ║                           │
+│                           ║                                                                                  ║                           │
+│                           ║                                                                                  ║                           │
+│                           ║                                                                                  ║                           │
+│                           ║                                                                                  ║                           │
+│                           ╚══════════════════════════════════════════════════════════════════════════════════╝                           │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+│                              │║                                                                      ║│                                  │
+└──────────────────────────────┘└─   1:1 ═════════════════════════════════════════════════════════════─┘└──────────────────────────────────┘
+ F2 Save  F3 Open  Ctrl+F Find  F5 Zoom  F6 Next  F10 Menu  Alt+X Exit  │ error: Import "odoo" could not be resolved (basedpyright)         

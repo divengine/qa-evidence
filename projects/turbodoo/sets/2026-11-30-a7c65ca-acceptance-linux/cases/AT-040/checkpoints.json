@@ -1,0 +1,19 @@
+{
+ "test": "acceptance/journeys/test_at_040_debug_a_script.py::test_debug_a_script",
+ "checkpoints": [
+  {
+   "order": 1,
+   "name": "paused",
+   "caption": "Stopped at the breakpoint: the call stack and the variables",
+   "screen": "01-paused.svg",
+   "text": "01-paused.txt"
+  },
+  {
+   "order": 2,
+   "name": "ended",
+   "caption": "The program ran to its end; the Output shows what it printed",
+   "screen": "02-ended.svg",
+   "text": "02-ended.txt"
+  }
+ ]
+}

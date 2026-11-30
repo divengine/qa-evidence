@@ -1,0 +1,12 @@
+{
+ "test": "acceptance/terminal/test_rt_002_exit_stops_children.py::test_exit_stops_the_program_debugpy_and_the_language_server",
+ "checkpoints": [
+  {
+   "order": 1,
+   "name": "running",
+   "caption": "loop.py runs under the debugger; its output shows",
+   "screen": "01-running.svg",
+   "text": "01-running.txt"
+  }
+ ]
+}
