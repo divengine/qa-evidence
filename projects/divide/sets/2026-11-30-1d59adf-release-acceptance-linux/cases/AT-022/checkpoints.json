@@ -1,0 +1,12 @@
+{
+ "test": "acceptance/journeys/test_at_022_provider_never_runs_by_itself.py::test_nothing_runs_the_provider_but_the_user",
+ "checkpoints": [
+  {
+   "order": 1,
+   "name": "nothing-ran",
+   "caption": "Typed, completed, checked and asked MCP: the provider never ran",
+   "screen": "01-nothing-ran.svg",
+   "text": "01-nothing-ran.txt"
+  }
+ ]
+}

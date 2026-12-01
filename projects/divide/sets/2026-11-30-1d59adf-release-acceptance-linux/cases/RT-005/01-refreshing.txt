@@ -1,0 +1,24 @@
+  File  Edit  Search  Run  Debug  Git  Window  Tools  Options  Help
+╔[■]══════════════════════════ templates/page.tpl ════════════════════════1═[▲]╗
+║1  Hello {$name}                                                              ║
+║2                                                                             ║
+║                                                                              ║
+║                                                                              ║
+║             ╔[■]═════════ Refreshing template data ════════════╗             ║
+║             ║ Template: templates/page.tpl                     ║             ║
+║             ║   Script: tools/slow.php                         ║             ║
+║             ║    Limit: 60 s                                   ║             ║
+║             ║     Time: 0.0 s                                  ║             ║
+║             ║                                                  ║             ║
+║             ║ ▓██▓░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   ║             ║
+║             ║                                                  ║             ║
+║             ║                Press Esc to stop                 ║             ║
+║             ║                                                  ║             ║
+║             ║                                                  ║             ║
+║             ╚══════════════════════════════════════════════════╝             ║
+║                                                                              ║
+║                                                                              ║
+║                                                                              ║
+║                                                                              ║
+└─   1:1 ═════════════════════════════════════════════════════════════════════─┘
+ F2 Save  F3 Open  Alt+F3 Close  F5 Zoom  F6 Next  F10 Menu  Alt+X Exit  │ Div

@@ -1,0 +1,40 @@
+  File  Edit  Search  Run  Debug  Git  Window  Tools  Options  Help                                                                         
+┌[■]───────────────── flows/generate_php_dto.yml ───────────────1─[▲]┐╔[■]════════════════ Output: generate_php_dto.yml ══════════════2═[▲]╗
+│ 1  # A generator: a PHP DTO class and its README from a JSON model,│║  1  State: done                                                    ▲
+│ 2  # This Flow orders its stages; the work is in functions/ and the│║  2  Result: Processed successfully at 2026-11-30T13:28:48+00:00    ■
+│ 3  id: generate_php_dto                                            │║  3  Context saved to .div/runner/flows/generate_php_dto.yml.context▒
+│ 4  description: A PHP DTO class and its README from model/package_i│║  4                                                                 ▒
+│ 5  blocks:                                                         │║  5  ── log ──                                                      ▒
+│ 6    main:                                                         │║  6  INFO  Starting job execution for flow: /tmp/pytest-of-runner/py▒
+│ 7      description: From the model to checked code and a report    │║  7  INFO  Initial context summary: model=model/package_info.json, o▒
+│ 8      steps:                                                      │║  8  INFO  Executing flow function... Closure::__invoke             ▒
+│ 9        load:                                                     │║  9  INFO  Starting flow execution with initial block: main         ▒
+│10          activity: load_model          # the model, and one hash │║ 10  DEBUG Block flow activity -> Closure::__invoke.load [1]        ▒
+│11        validate:                                                 │║ 11  DEBUG Block flow call -> validate.validate [2] -> validate[0]  ▒
+│12          call: validate.               # back here only when the │║ 12  DEBUG Block flow activity -> Closure::__invoke.schema [1]      ▒
+│13        current:                                                  │║ 13  DEBUG Block flow activity -> Closure::__invoke.identifiers [2] ▒
+│14          condition: outputs_current    # same inputs, outputs unt│║ 14  DEBUG Block flow condition -> Closure::__invoke.reject [3]     ▒
+│15          context: {regenerated: false}                           │║ 15  DEBUG Block flow condition -> Closure::__invoke.current [3]    ▒
+│16          jump: .verify                 # nothing to generate     │║ 16  DEBUG Block flow context.update -> updateContext.generate [4]  ▒
+│17        generate:                                                 │║ 17  DEBUG Block flow call -> generate.generate [4] -> generate[0]  ▒
+│18          context: {regenerated: true}                            │║ 18  DEBUG Block flow activity -> Closure::__invoke.php [1]         ▒
+│19          call: generate.                                         │║ 19  DEBUG Block flow activity -> Closure::__invoke.readme [2]      ▒
+│20        verify:                                                   │║ 20  DEBUG Block flow activity -> Closure::__invoke.manifest [3]    ▒
+│21          call: quality.lint                                      │║ 21  DEBUG Block flow call -> quality.verify [5] -> quality[0]      ▒
+│22        report:                                                   │║ 22  DEBUG Block flow activity -> Closure::__invoke.lint [1]        ▒
+│23          activity: write_report        # build/report.json       │║ 23  DEBUG Block flow activity -> Closure::__invoke.verify [2]      ▒
+│24    validate:                                                     │║ 24  DEBUG Block flow activity -> Closure::__invoke.report [6]      ▒
+│25      description: The model's schema and identifiers             │║ 25                                                                 ▒
+│26      steps:                                                      │║ 26  ── context ──                                                  ▒
+│27        schema:                                                   │║ 27  {                                                              ▒
+│28          module: validate                                        │║ 28    "model": "model/package_info.json",                          ▒
+│29          activity: schema                                        │║ 29    "output": "build",                                           ▒
+│30        identifiers:                                              │║ 30    "_root_folder": "/tmp/pytest-of-runner/pytest-0/test_the_gene▒
+│31          module: validate                                        │║ 31    "_runner_started_at": "2026-11-30T13:28:48+00:00",           ▒
+│32          activity: identifiers                                   │║ 32    "_runner_state": "done",                                     ▒
+│33        reject:                                                   │║ 33    "_runner_result": "Processed successfully at 2026-11-30T13:28▒
+│34          module: validate                                        │║ 34    "_runner_error": null,                                       ▒
+│35          condition: has_problems                                 │║ 35    "_exception_pause_token": "pause-11aa128324a843113a9c38536b79▒
+│36          activity: reject              # ends the run in error, b│║ 36    "_exception_jump_token": "jump-081b42f808f54a942db00f430498a1▼
+└─   1:1 ────────────────────────────────────────────────────────────┘└◄■▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒►─┘
+ F2 Save  F3 Open  Alt+F3 Close  F5 Zoom  F6 Next  F10 Menu  Alt+X Exit  │ generate_php_dto.yml · done · 0.07s                              

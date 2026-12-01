@@ -1,0 +1,19 @@
+{
+ "test": "acceptance/terminal/test_rt_005_provider_stopped_with_esc.py::test_esc_stops_a_slow_provider",
+ "checkpoints": [
+  {
+   "order": 1,
+   "name": "refreshing",
+   "caption": "The slow provider runs under the progress box",
+   "screen": "01-refreshing.svg",
+   "text": "01-refreshing.txt"
+  },
+  {
+   "order": 2,
+   "name": "stopped",
+   "caption": "Esc stopped it: the box says Stopped, and its PHP is gone",
+   "screen": "02-stopped.svg",
+   "text": "02-stopped.txt"
+  }
+ ]
+}

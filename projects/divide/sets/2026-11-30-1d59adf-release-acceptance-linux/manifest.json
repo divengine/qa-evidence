@@ -1,0 +1,581 @@
+{
+  "manifest_version": 1,
+  "set": "2026-11-30-1d59adf-release-acceptance-linux",
+  "project": "divide",
+  "suite": "release-acceptance-linux",
+  "subject": {
+    "repository": "divengine/divide",
+    "commit": "1d59adf359eea5a8aab8542fba4eed00bb93542b",
+    "ref": "main"
+  },
+  "catalogue": {
+    "repository": "divengine/divide",
+    "path": "docs/acceptance-catalogue.md",
+    "commit": "1d59adf359eea5a8aab8542fba4eed00bb93542b"
+  },
+  "execution": {
+    "kind": "github-actions",
+    "repository": "divengine/divide",
+    "workflow": "tests",
+    "run_id": 46428710980,
+    "run_attempt": 1,
+    "url": "https://github.com/divengine/divide/actions/runs/46428710980",
+    "jobs": [
+      {
+        "name": "Acceptance journeys (Linux)",
+        "result": "success",
+        "url": "https://github.com/divengine/divide/actions/runs/46428710980/job/141882502932"
+      },
+      {
+        "name": "Real terminal (Linux)",
+        "result": "success",
+        "url": "https://github.com/divengine/divide/actions/runs/46428710980/job/141882502988"
+      }
+    ]
+  },
+  "environment": {
+    "os": "ubuntu-latest",
+    "python": "3.12.16",
+    "php": "8.3.37",
+    "tools": {
+      "pytest": "9.2.0",
+      "tui-test": "0.1.1",
+      "psutil": "7.2.2"
+    }
+  },
+  "started_at": "2026-11-30T13:28:29Z",
+  "finished_at": "2026-11-30T13:29:22Z",
+  "result": "passed",
+  "cases": [
+    {
+      "id": "AT-001",
+      "title": "Edit a file, save it, and find it saved when the project is opened again",
+      "result": "passed",
+      "files": [
+        "logs/acceptance-journeys.txt",
+        "cases/AT-001/01-opened.svg",
+        "cases/AT-001/01-opened.txt",
+        "cases/AT-001/02-saved.svg",
+        "cases/AT-001/02-saved.txt",
+        "cases/AT-001/03-reopened.svg",
+        "cases/AT-001/03-reopened.txt",
+        "cases/AT-001/checkpoints.json"
+      ]
+    },
+    {
+      "id": "AT-010",
+      "title": "Run examples/generator from divide and get artifacts that say what the model says",
+      "result": "passed",
+      "files": [
+        "logs/acceptance-journeys.txt",
+        "cases/AT-010/01-flow-opened.svg",
+        "cases/AT-010/01-flow-opened.txt",
+        "cases/AT-010/02-first-run-done.svg",
+        "cases/AT-010/02-first-run-done.txt",
+        "cases/AT-010/03-second-run-done.svg",
+        "cases/AT-010/03-second-run-done.txt",
+        "cases/AT-010/checkpoints.json"
+      ]
+    },
+    {
+      "id": "RT-001",
+      "title": "divide starts in a real terminal, takes keys, saves and exits cleanly",
+      "result": "passed",
+      "files": [
+        "logs/real-terminal.txt",
+        "cases/RT-001/01-started.svg",
+        "cases/RT-001/01-started.txt",
+        "cases/RT-001/02-saved.svg",
+        "cases/RT-001/02-saved.txt",
+        "cases/RT-001/checkpoints.json"
+      ]
+    },
+    {
+      "id": "RT-002",
+      "title": "Exiting divide stops what it started: no hang, no process left",
+      "result": "passed",
+      "files": [
+        "logs/real-terminal.txt",
+        "cases/RT-002/01-web-server-dialog.svg",
+        "cases/RT-002/01-web-server-dialog.txt",
+        "cases/RT-002/02-serving.svg",
+        "cases/RT-002/02-serving.txt",
+        "cases/RT-002/checkpoints.json"
+      ]
+    },
+    {
+      "id": "AT-019",
+      "title": "A template's data provider, trusted and refreshed, renders what the generator renders",
+      "result": "passed",
+      "files": [
+        "logs/acceptance-journeys.txt",
+        "cases/AT-019/01-trust-question.svg",
+        "cases/AT-019/01-trust-question.txt",
+        "cases/AT-019/02-rendered.svg",
+        "cases/AT-019/02-rendered.txt",
+        "cases/AT-019/checkpoints.json"
+      ]
+    },
+    {
+      "id": "AT-020",
+      "title": "A provider whose trust is refused never runs",
+      "result": "passed",
+      "files": [
+        "logs/acceptance-journeys.txt",
+        "cases/AT-020/01-refused-twice.svg",
+        "cases/AT-020/01-refused-twice.txt",
+        "cases/AT-020/checkpoints.json"
+      ]
+    },
+    {
+      "id": "AT-021",
+      "title": "A failed refresh says why and keeps the last valid data",
+      "result": "passed",
+      "files": [
+        "logs/acceptance-journeys.txt",
+        "cases/AT-021/01-failure-exit.svg",
+        "cases/AT-021/01-failure-exit.txt",
+        "cases/AT-021/02-failure-json.svg",
+        "cases/AT-021/02-failure-json.txt",
+        "cases/AT-021/03-failure-timeout.svg",
+        "cases/AT-021/03-failure-timeout.txt",
+        "cases/AT-021/checkpoints.json"
+      ]
+    },
+    {
+      "id": "AT-022",
+      "title": "Nothing but the user's refresh runs a provider",
+      "result": "passed",
+      "files": [
+        "logs/acceptance-journeys.txt",
+        "cases/AT-022/01-nothing-ran.svg",
+        "cases/AT-022/01-nothing-ran.txt",
+        "cases/AT-022/checkpoints.json"
+      ]
+    },
+    {
+      "id": "AT-023",
+      "title": "A changed provider script is stale until it is refreshed",
+      "result": "passed",
+      "files": [
+        "logs/acceptance-journeys.txt",
+        "cases/AT-023/01-stale.svg",
+        "cases/AT-023/01-stale.txt",
+        "cases/AT-023/02-changes-shown.svg",
+        "cases/AT-023/02-changes-shown.txt",
+        "cases/AT-023/03-valid-again.svg",
+        "cases/AT-023/03-valid-again.txt",
+        "cases/AT-023/checkpoints.json"
+      ]
+    },
+    {
+      "id": "RT-005",
+      "title": "Esc stops a slow provider in a real terminal",
+      "result": "passed",
+      "files": [
+        "logs/real-terminal.txt",
+        "cases/RT-005/01-refreshing.svg",
+        "cases/RT-005/01-refreshing.txt",
+        "cases/RT-005/02-stopped.svg",
+        "cases/RT-005/02-stopped.txt",
+        "cases/RT-005/checkpoints.json"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "logs/acceptance-journeys.txt",
+      "sha256": "15253a2e59144462909c1a6ecd4fa3de834a03dda348ae5ce058d276fa0c5d4b",
+      "bytes": 2558,
+      "media_type": "text/plain",
+      "description": "The pytest -v session of the Acceptance journeys job, cut from the run's public log"
+    },
+    {
+      "path": "logs/real-terminal.txt",
+      "sha256": "7f34841c4e95a71048ef47b6a20568b42f3d42bf28737e1f7f796f22c3f4caa4",
+      "bytes": 886,
+      "media_type": "text/plain",
+      "description": "The pytest -v session of the Real terminal job, cut from the run's public log"
+    },
+    {
+      "path": "cases/AT-001/01-opened.svg",
+      "sha256": "aa779daaea939ed3bf7a0e5b159e96a347fd0dcbfed655518302e31cee877c0d",
+      "bytes": 39072,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 1, opened: divide opened the project with page.tpl (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/AT-001/01-opened.txt",
+      "sha256": "1f1e9c4ac15d93569a02beee831b1da2311c26e03efb5fbc3bd06e1b585c7446",
+      "bytes": 3492,
+      "media_type": "text/plain",
+      "description": "Checkpoint 1, opened: divide opened the project with page.tpl (screen as text)"
+    },
+    {
+      "path": "cases/AT-001/02-saved.svg",
+      "sha256": "bb9ff12ec21d7d3ead3e9380e3f1a453dc0180e75000db93daa23a7225cec23a",
+      "bytes": 38996,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 2, saved: F2 saved World Hello to page.tpl (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/AT-001/02-saved.txt",
+      "sha256": "ca576f42d623e84dae742e8e02a1d39f36ba1b3671de7420fa039f83c4466b4d",
+      "bytes": 3492,
+      "media_type": "text/plain",
+      "description": "Checkpoint 2, saved: F2 saved World Hello to page.tpl (screen as text)"
+    },
+    {
+      "path": "cases/AT-001/03-reopened.svg",
+      "sha256": "450ec8401b6c30db79250bba24ceb5928e88823e8f820173d027dfbb2711299c",
+      "bytes": 38828,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 3, reopened: Opened again, page.tpl shows World Hello, with no unsaved mark (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/AT-001/03-reopened.txt",
+      "sha256": "637536d12d739e7825b5c8ebf1d3837127dd28d83bfc6c7ca561d093b896e24e",
+      "bytes": 3492,
+      "media_type": "text/plain",
+      "description": "Checkpoint 3, reopened: Opened again, page.tpl shows World Hello, with no unsaved mark (screen as text)"
+    },
+    {
+      "path": "cases/AT-001/checkpoints.json",
+      "sha256": "e6f7b02664a056aaef6cd2c27ab3fda4ff4cc89fe1425e771a3938d4ff2fcbf3",
+      "bytes": 611,
+      "media_type": "application/json",
+      "description": "The checkpoints' order and captions, as the test wrote them"
+    },
+    {
+      "path": "cases/AT-010/01-flow-opened.svg",
+      "sha256": "67f7a18fe8ae022e66246346dbbdd8342d82a9acfaf4545e6cbe980369803e44",
+      "bytes": 89460,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 1, flow-opened: The generator's Flow, open in divide (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/AT-010/01-flow-opened.txt",
+      "sha256": "97223afc6dd5396db6ef973f35322cd55c697be5abbf2dffab4bfeb991f91cf7",
+      "bytes": 6266,
+      "media_type": "text/plain",
+      "description": "Checkpoint 1, flow-opened: The generator's Flow, open in divide (screen as text)"
+    },
+    {
+      "path": "cases/AT-010/02-first-run-done.svg",
+      "sha256": "839fc807e24976d4dbf5e7301b67a0f30a3d6de508a27d873085e8288c6ec285",
+      "bytes": 143124,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 2, first-run-done: The first run ended done (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/AT-010/02-first-run-done.txt",
+      "sha256": "59474a93a7bb2e41429df4a6ed176af0811a13ccc136e9d199d6bb881ead035a",
+      "bytes": 6358,
+      "media_type": "text/plain",
+      "description": "Checkpoint 2, first-run-done: The first run ended done (screen as text)"
+    },
+    {
+      "path": "cases/AT-010/03-second-run-done.svg",
+      "sha256": "c72a56d9cdbadba8ee737df8e28cf92bf3e0bbf19165047a53c434515c6a6adf",
+      "bytes": 144138,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 3, second-run-done: The second run ended done and skipped generation (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/AT-010/03-second-run-done.txt",
+      "sha256": "3ae099dff262a9fafdab68c61f75fb8c4cfcdebeaf6951fddb17856456bb298b",
+      "bytes": 6358,
+      "media_type": "text/plain",
+      "description": "Checkpoint 3, second-run-done: The second run ended done and skipped generation (screen as text)"
+    },
+    {
+      "path": "cases/AT-010/checkpoints.json",
+      "sha256": "5a63cc7ba9d91abf5002406eed82c72feeea8490dceaa3fe19d8b0fdf9c8b287",
+      "bytes": 684,
+      "media_type": "application/json",
+      "description": "The checkpoints' order and captions, as the test wrote them"
+    },
+    {
+      "path": "cases/RT-001/01-started.svg",
+      "sha256": "ea4264c992ffe4840aebe268cd24060ac17e52ee14d1e198ed64c1491a05626d",
+      "bytes": 14266,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 1, started: divide started in a real terminal with page.tpl (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/RT-001/01-started.txt",
+      "sha256": "870a25dd3afc40a14298cd3af32db72edba86347f769c6a479ee9c64a9c9c74d",
+      "bytes": 2287,
+      "media_type": "text/plain",
+      "description": "Checkpoint 1, started: divide started in a real terminal with page.tpl (screen as text)"
+    },
+    {
+      "path": "cases/RT-001/02-saved.svg",
+      "sha256": "af0bc96423faa8a0bbb0326b00260de3395c29ec7ea6a7246ecc4614609fbb26",
+      "bytes": 15229,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 2, saved: F2 saved World Hello, and divide said so (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/RT-001/02-saved.txt",
+      "sha256": "a149f2f398eecb1c1ffe858f6f73cffad75c80bfd798c696f49798024d0eedc9",
+      "bytes": 2215,
+      "media_type": "text/plain",
+      "description": "Checkpoint 2, saved: F2 saved World Hello, and divide said so (screen as text)"
+    },
+    {
+      "path": "cases/RT-001/checkpoints.json",
+      "sha256": "1bc21372beba254d2de91dcc7c636079183be6ead20aa6688b48614d3e9dbe06",
+      "bytes": 446,
+      "media_type": "application/json",
+      "description": "The checkpoints' order and captions, as the test wrote them"
+    },
+    {
+      "path": "cases/RT-002/01-web-server-dialog.svg",
+      "sha256": "f95baa39d999752b47ee5537e779fe45f4aab4bd238b3d2f404b069541a93aae",
+      "bytes": 27018,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 1, web-server-dialog: Run > Web server, with a free address and no browser (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/RT-002/01-web-server-dialog.txt",
+      "sha256": "a409dd565b49fa4e5d39ca42a16fa56c588c4e628ac4f8ee776e6de73744802f",
+      "bytes": 3366,
+      "media_type": "text/plain",
+      "description": "Checkpoint 1, web-server-dialog: Run > Web server, with a free address and no browser (screen as text)"
+    },
+    {
+      "path": "cases/RT-002/02-serving.svg",
+      "sha256": "c42f62c8bc900fd617a4396687d5a1ca21517fde986b718285851f8cafd559f6",
+      "bytes": 22124,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 2, serving: divide's php -S answered a request from outside divide (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/RT-002/02-serving.txt",
+      "sha256": "dc12114449829e479032c02b2f3ed1c140ef6693309844adbc95f10ed2a66f2c",
+      "bytes": 3622,
+      "media_type": "text/plain",
+      "description": "Checkpoint 2, serving: divide's php -S answered a request from outside divide (screen as text)"
+    },
+    {
+      "path": "cases/RT-002/checkpoints.json",
+      "sha256": "daeb9cfe13d64fc31227ded7433f26b2d607f672a36621bec6ce3a83f9c6d010",
+      "bytes": 524,
+      "media_type": "application/json",
+      "description": "The checkpoints' order and captions, as the test wrote them"
+    },
+    {
+      "path": "cases/AT-019/01-trust-question.svg",
+      "sha256": "1a08b1f00aab561e25f32004d53a3dc5445a7eeb519c1f075753e27da8d133f4",
+      "bytes": 104000,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 1, trust-question: The trust question names the script: real PHP, not a sandbox (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/AT-019/01-trust-question.txt",
+      "sha256": "11825b30ccbdbfffcfa30aab012328b737a1f4b677d2dae41281ea5c3d49ca49",
+      "bytes": 6664,
+      "media_type": "text/plain",
+      "description": "Checkpoint 1, trust-question: The trust question names the script: real PHP, not a sandbox (screen as text)"
+    },
+    {
+      "path": "cases/AT-019/02-rendered.svg",
+      "sha256": "172da73ef1bb97ff22b6f2ae0237d2abc285a5354941f6a5a81c9b44700d8274",
+      "bytes": 141886,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 2, rendered: Ctrl+F9 rendered the template with the snapshot, as the generator does (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/AT-019/02-rendered.txt",
+      "sha256": "57be25a006c3064570d5abee4ba8ac323f5e316c6b527a8295b74e71755a6a96",
+      "bytes": 6656,
+      "media_type": "text/plain",
+      "description": "Checkpoint 2, rendered: Ctrl+F9 rendered the template with the snapshot, as the generator does (screen as text)"
+    },
+    {
+      "path": "cases/AT-019/checkpoints.json",
+      "sha256": "a94c476b89edcd6ca6f2063b9634f521b3917c1c878ea9961aabc666480fb365",
+      "bytes": 549,
+      "media_type": "application/json",
+      "description": "The checkpoints' order and captions, as the test wrote them"
+    },
+    {
+      "path": "cases/AT-020/01-refused-twice.svg",
+      "sha256": "02b4aec4b103950aa35600cf058367ebac60c8cee852962fc8edd2551a5cdd81",
+      "bytes": 86682,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 1, refused-twice: Asked twice, refused twice: nothing ran (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/AT-020/01-refused-twice.txt",
+      "sha256": "5786e1cf43c3a4a926ec571c0a9bb912e1aa8f5e8014b8027e0ff797fb77d059",
+      "bytes": 6284,
+      "media_type": "text/plain",
+      "description": "Checkpoint 1, refused-twice: Asked twice, refused twice: nothing ran (screen as text)"
+    },
+    {
+      "path": "cases/AT-020/checkpoints.json",
+      "sha256": "3b4b3265689f1c903acc24d761fef91ad944cbf8a09f6c1be1ed9c4274cb8e58",
+      "bytes": 310,
+      "media_type": "application/json",
+      "description": "The checkpoints' order and captions, as the test wrote them"
+    },
+    {
+      "path": "cases/AT-021/01-failure-exit.svg",
+      "sha256": "7e38bb2420e7958d7c2810947efe72643f9ad345e9db8bdbb779e4f72750ddc0",
+      "bytes": 68033,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 1, failure-exit: Messages says why (exit code 1) and that the last valid data is kept (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/AT-021/01-failure-exit.txt",
+      "sha256": "83fd6a2c131232b1bc4517686198bbac9141443d4b3a4e717bdd00b073ad76e8",
+      "bytes": 6845,
+      "media_type": "text/plain",
+      "description": "Checkpoint 1, failure-exit: Messages says why (exit code 1) and that the last valid data is kept (screen as text)"
+    },
+    {
+      "path": "cases/AT-021/02-failure-json.svg",
+      "sha256": "403894da48680f8cb2568a8b34c9a850ab9ccfe66b1f61c1549c36f298828a02",
+      "bytes": 68435,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 2, failure-json: Messages says why (no valid JSON) and that the last valid data is kept (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/AT-021/02-failure-json.txt",
+      "sha256": "64fc397dcca0557470396bfb7da6c505816762d02ee1c67a9d31f914a2737dbd",
+      "bytes": 6845,
+      "media_type": "text/plain",
+      "description": "Checkpoint 2, failure-json: Messages says why (no valid JSON) and that the last valid data is kept (screen as text)"
+    },
+    {
+      "path": "cases/AT-021/03-failure-timeout.svg",
+      "sha256": "f99bee82e31ab125fd19ff0b8c41558e9b5dc0bdf19380af6083aacd968055f6",
+      "bytes": 68536,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 3, failure-timeout: Messages says why (longer than 2s) and that the last valid data is kept (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/AT-021/03-failure-timeout.txt",
+      "sha256": "a58ad4926417f4c70ce228df7113fed012b8c58d57b20062388b3104b659b11d",
+      "bytes": 6845,
+      "media_type": "text/plain",
+      "description": "Checkpoint 3, failure-timeout: Messages says why (longer than 2s) and that the last valid data is kept (screen as text)"
+    },
+    {
+      "path": "cases/AT-021/checkpoints.json",
+      "sha256": "a433341630f5996a7356df322fa3a91397398d9d08eb89821333f4bbdcda6341",
+      "bytes": 761,
+      "media_type": "application/json",
+      "description": "The checkpoints' order and captions, as the test wrote them"
+    },
+    {
+      "path": "cases/AT-022/01-nothing-ran.svg",
+      "sha256": "3e4b163d06573803b2cd0f6eba552f45b48e5373ec669db6b65453f2fcc8e54d",
+      "bytes": 82418,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 1, nothing-ran: Typed, completed, checked and asked MCP: the provider never ran (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/AT-022/01-nothing-ran.txt",
+      "sha256": "501a8ef5cfb99dc42238641aee26fac779d4292faad8c3cbf44df84b6d9c2ac4",
+      "bytes": 6815,
+      "media_type": "text/plain",
+      "description": "Checkpoint 1, nothing-ran: Typed, completed, checked and asked MCP: the provider never ran (screen as text)"
+    },
+    {
+      "path": "cases/AT-022/checkpoints.json",
+      "sha256": "ae45d3ed7ededf917ff3fa51842506300caa63b16d08501f6d5b79b31460bac1",
+      "bytes": 344,
+      "media_type": "application/json",
+      "description": "The checkpoints' order and captions, as the test wrote them"
+    },
+    {
+      "path": "cases/AT-023/01-stale.svg",
+      "sha256": "0ed52b73ebeded1a21afd89019541ded9fc0321a83b601009b4c371440f72dcb",
+      "bytes": 99939,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 1, stale: The provider box says the snapshot is stale; nothing ran (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/AT-023/01-stale.txt",
+      "sha256": "cbbbb29cc65d7655994837b356c60aa42180bf2914f2360614cbc8752ebe79d3",
+      "bytes": 6706,
+      "media_type": "text/plain",
+      "description": "Checkpoint 1, stale: The provider box says the snapshot is stale; nothing ran (screen as text)"
+    },
+    {
+      "path": "cases/AT-023/02-changes-shown.svg",
+      "sha256": "e4e572eadc9a14dc5fa94175cdcd6daf70f1c502a23d2570f1a2f0ca7929f0a3",
+      "bytes": 101793,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 2, changes-shown: The next refresh shows the added line first (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/AT-023/02-changes-shown.txt",
+      "sha256": "0f9efd0c4c6540cf7da67e5196ca1f55f37db8a248736ee9b2ffe70aa4196fcb",
+      "bytes": 6640,
+      "media_type": "text/plain",
+      "description": "Checkpoint 2, changes-shown: The next refresh shows the added line first (screen as text)"
+    },
+    {
+      "path": "cases/AT-023/03-valid-again.svg",
+      "sha256": "c1e9530e78419e0740d65f0a25749bfb34033a52cc20f536b715bd49e99557cc",
+      "bytes": 99871,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 3, valid-again: After the refresh, the snapshot is valid again (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/AT-023/03-valid-again.txt",
+      "sha256": "da59118e45b13e79bc536ce9ca9eba1af16188f172002f2f5e6dc78e47c35f1e",
+      "bytes": 6706,
+      "media_type": "text/plain",
+      "description": "Checkpoint 3, valid-again: After the refresh, the snapshot is valid again (screen as text)"
+    },
+    {
+      "path": "cases/AT-023/checkpoints.json",
+      "sha256": "e63d12ba4a01cce93185ce72ef1966287de30e839f55dd7f7a3ca3be77405abc",
+      "bytes": 681,
+      "media_type": "application/json",
+      "description": "The checkpoints' order and captions, as the test wrote them"
+    },
+    {
+      "path": "cases/RT-005/01-refreshing.svg",
+      "sha256": "5f5e024da531b5d786dcb964113ebcd893561c0eaf10a6e81bab2faed5463f4e",
+      "bytes": 20516,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 1, refreshing: The slow provider runs under the progress box (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/RT-005/01-refreshing.txt",
+      "sha256": "638d5b3c5538fb0c46f2fbb35fff6d83f205f038a5a6996851fcd83ae99bfaf0",
+      "bytes": 2551,
+      "media_type": "text/plain",
+      "description": "Checkpoint 1, refreshing: The slow provider runs under the progress box (screen as text)"
+    },
+    {
+      "path": "cases/RT-005/02-stopped.svg",
+      "sha256": "511e74e36fb80d12c7bd0b184c7c4347e7696fd69ab37a1e2e2d4cce6b8ac090",
+      "bytes": 20671,
+      "media_type": "image/svg+xml",
+      "description": "Checkpoint 2, stopped: Esc stopped it: the box says Stopped, and its PHP is gone (screen as SVG (Textual's or tui-test's export))"
+    },
+    {
+      "path": "cases/RT-005/02-stopped.txt",
+      "sha256": "4847246c3eeab054d67c660b759223044ee13db7375aa34c6653c3879c6a0ca9",
+      "bytes": 2557,
+      "media_type": "text/plain",
+      "description": "Checkpoint 2, stopped: Esc stopped it: the box says Stopped, and its PHP is gone (screen as text)"
+    },
+    {
+      "path": "cases/RT-005/checkpoints.json",
+      "sha256": "dfb05b16b383477aebb5010bb43e95704bfc346c5d379aa533661595914ec13d",
+      "bytes": 486,
+      "media_type": "application/json",
+      "description": "The checkpoints' order and captions, as the test wrote them"
+    }
+  ],
+  "supersedes": null,
+  "notes": "The acceptance tests of divide 0.11.0, run in CI on Linux in strict mode by the run of main at the commit released as v0.11.0 (https://github.com/divengine/divide/releases/tag/v0.11.0), push event. These two jobs ran once, in attempt 1, and passed. In that attempt the Windows unit-test job failed intermittently (issue 29); one authorized diagnostic rerun of the failed jobs (attempt 2) passed, and the release followed it. The screens are the run's acceptance-checkpoints and terminal-checkpoints artifacts, published as produced: each is a screen at a moment the scenario's own checks had just confirmed. The SVG screens name the FiraCode web font (SIL Open Font License 1.1) by URL; the font is not included. The journeys log also holds the checks of the tests' own support code (test_support_checks.py), which are not catalogue cases. Durations per case are not recorded: see the logs."
+}

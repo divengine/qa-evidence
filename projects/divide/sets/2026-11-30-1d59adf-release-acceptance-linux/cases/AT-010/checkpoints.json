@@ -1,0 +1,26 @@
+{
+ "test": "acceptance/journeys/test_at_010_run_the_generator.py::test_the_generator_runs_from_divide_and_its_artifacts_check",
+ "checkpoints": [
+  {
+   "order": 1,
+   "name": "flow-opened",
+   "caption": "The generator's Flow, open in divide",
+   "screen": "01-flow-opened.svg",
+   "text": "01-flow-opened.txt"
+  },
+  {
+   "order": 2,
+   "name": "first-run-done",
+   "caption": "The first run ended done",
+   "screen": "02-first-run-done.svg",
+   "text": "02-first-run-done.txt"
+  },
+  {
+   "order": 3,
+   "name": "second-run-done",
+   "caption": "The second run ended done and skipped generation",
+   "screen": "03-second-run-done.svg",
+   "text": "03-second-run-done.txt"
+  }
+ ]
+}
