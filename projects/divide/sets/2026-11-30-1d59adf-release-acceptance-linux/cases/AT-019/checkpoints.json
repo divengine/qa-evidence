@@ -1,0 +1,19 @@
+{
+ "test": "acceptance/journeys/test_at_019_provider_refresh_and_render.py::test_refresh_trust_and_render_like_the_generator",
+ "checkpoints": [
+  {
+   "order": 1,
+   "name": "trust-question",
+   "caption": "The trust question names the script: real PHP, not a sandbox",
+   "screen": "01-trust-question.svg",
+   "text": "01-trust-question.txt"
+  },
+  {
+   "order": 2,
+   "name": "rendered",
+   "caption": "Ctrl+F9 rendered the template with the snapshot, as the generator does",
+   "screen": "02-rendered.svg",
+   "text": "02-rendered.txt"
+  }
+ ]
+}

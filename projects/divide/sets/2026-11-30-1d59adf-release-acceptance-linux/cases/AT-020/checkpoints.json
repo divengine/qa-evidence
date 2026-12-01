@@ -1,0 +1,12 @@
+{
+ "test": "acceptance/journeys/test_at_020_provider_trust_refused.py::test_a_refused_provider_never_runs",
+ "checkpoints": [
+  {
+   "order": 1,
+   "name": "refused-twice",
+   "caption": "Asked twice, refused twice: nothing ran",
+   "screen": "01-refused-twice.svg",
+   "text": "01-refused-twice.txt"
+  }
+ ]
+}

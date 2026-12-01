@@ -1,0 +1,26 @@
+{
+ "test": "acceptance/journeys/test_at_023_provider_script_changed.py::test_a_changed_script_is_stale_until_refreshed",
+ "checkpoints": [
+  {
+   "order": 1,
+   "name": "stale",
+   "caption": "The provider box says the snapshot is stale; nothing ran",
+   "screen": "01-stale.svg",
+   "text": "01-stale.txt"
+  },
+  {
+   "order": 2,
+   "name": "changes-shown",
+   "caption": "The next refresh shows the added line first",
+   "screen": "02-changes-shown.svg",
+   "text": "02-changes-shown.txt"
+  },
+  {
+   "order": 3,
+   "name": "valid-again",
+   "caption": "After the refresh, the snapshot is valid again",
+   "screen": "03-valid-again.svg",
+   "text": "03-valid-again.txt"
+  }
+ ]
+}

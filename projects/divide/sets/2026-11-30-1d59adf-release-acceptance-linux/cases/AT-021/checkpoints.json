@@ -1,0 +1,26 @@
+{
+ "test": "acceptance/journeys/test_at_021_provider_failures.py::test_failures_keep_the_last_valid_data",
+ "checkpoints": [
+  {
+   "order": 1,
+   "name": "failure-exit",
+   "caption": "Messages says why (exit code 1) and that the last valid data is kept",
+   "screen": "01-failure-exit.svg",
+   "text": "01-failure-exit.txt"
+  },
+  {
+   "order": 2,
+   "name": "failure-json",
+   "caption": "Messages says why (no valid JSON) and that the last valid data is kept",
+   "screen": "02-failure-json.svg",
+   "text": "02-failure-json.txt"
+  },
+  {
+   "order": 3,
+   "name": "failure-timeout",
+   "caption": "Messages says why (longer than 2s) and that the last valid data is kept",
+   "screen": "03-failure-timeout.svg",
+   "text": "03-failure-timeout.txt"
+  }
+ ]
+}

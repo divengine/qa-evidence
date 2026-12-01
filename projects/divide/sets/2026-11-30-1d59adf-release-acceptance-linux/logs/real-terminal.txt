@@ -1,0 +1,13 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.12.16/x64/bin/python
+rootdir: /home/runner/work/divide/divide
+configfile: pyproject.toml
+plugins: anyio-4.16.0, asyncio-1.5.0, platformdirs-4.14.9
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 3 items
+
+acceptance/terminal/test_rt_001_start_edit_save_exit.py::test_start_edit_save_exit PASSED [ 33%]
+acceptance/terminal/test_rt_002_exit_stops_children.py::test_exit_stops_the_web_server_and_leaves_nothing PASSED [ 66%]
+acceptance/terminal/test_rt_005_provider_stopped_with_esc.py::test_esc_stops_a_slow_provider PASSED [100%]
+
+============================== 3 passed in 4.58s ===============================

@@ -1,0 +1,19 @@
+{
+ "test": "acceptance/terminal/test_rt_002_exit_stops_children.py::test_exit_stops_the_web_server_and_leaves_nothing",
+ "checkpoints": [
+  {
+   "order": 1,
+   "name": "web-server-dialog",
+   "caption": "Run > Web server, with a free address and no browser",
+   "screen": "01-web-server-dialog.svg",
+   "text": "01-web-server-dialog.txt"
+  },
+  {
+   "order": 2,
+   "name": "serving",
+   "caption": "divide's php -S answered a request from outside divide",
+   "screen": "02-serving.svg",
+   "text": "02-serving.txt"
+  }
+ ]
+}

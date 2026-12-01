@@ -1,0 +1,40 @@
+  File  Edit  Search  Run  Debug  Git  Window  Tools  Options  Help                                                                         
+╔[■]═════════════════ Output: template-data.php ════════════════2═[▲]╗/dto.tpl ───────────────────────────────────────────────────────1─[▲]┐
+║1  (nothing on standard error)                                      ║                                                                     │
+║                                                                    ║                                                                     │
+║                                                                    ║ model or the template, not this file.                               │
+║                                                                    ║                                                                     │
+║                                                                    ║                                                                     │
+║                                                                    ║                                                                     │
+║                                                                    ║                                                                     │
+║                                                                    ║                                                                     │
+║                                                                    ║                                                                     │
+║                                                                    ║                                                                     │
+║                                                                    ║                                                                     │
+║                                                                    ║                                                                     │
+║                                                                    ║                                                                     │
+║                                                                    ║                                                                     │
+║                                                                    ║                                                                     │
+║                                                                    ║[/$fields]                                                           │
+║                                                                    ║                                                                     │
+║                                                                    ║                                                                     │
+║                                                                    ║                                                                     │
+║                                                                    ║                                                                     │
+║                                                                    ║                                                                     │
+║                                                                    ║                                                                     │
+║                                                                    ║                                                                     │
+║                                                                    ║                                                                     │
+║                                                                    ║                                                                     │
+║                                                                    ║e?,[/$fields]                                                        │
+║                                                                    ║                                                                     │
+║                                                                    ║                                                                     │
+└─══════════════════════════════════════════════════════════════════─┘─────────────────────────────────────────────────────────────────────┘
+╔[■]═════════════════════════════════════════════════════════════ Messages ═══════════════════════════════════════════════════════════3═[▲]╗
+║ » type to filter                                                                                                                         ║
+║dto.tpl: no Div errors                                                                                                                    ▲
+║── template data of dto.tpl: tools/template-data.php ──                                                                                   ■
+║Error: the provider took longer than 2s and was stopped                                                                                   ▒
+║The last valid data is kept                                                                                                               ▒
+║                                                                                                                                          ▼
+└─════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════─┘
+ F2 Save  F3 Open  Alt+F3 Close  F5 Zoom  F6 Next  F10 Menu  Alt+X Exit  │ /tmp/pytest-of-runner/pytest-0/test_failures_keep_the_last_va0/pr
